@@ -11,10 +11,91 @@
     "doi_url": "https://doi.org/10.1002/adma.75827",
     "cited_by_count": 0,
     "open_access": true,
-    "abstract": "All‐solid‐state lithium–sulfur batteries (ASSLSBs) offer high theoretical energy density, yet their practical viability is impeded by sluggish cathodic redox kinetics and uncontrolled anodic dendrite growth. Here, we address these challenges by a dual‐interface engineering strategy that exploits halogen anion migration to in situ construct phase‐separated localized electrochemical microreactors (LEMRs) at both electrodes. At the cathode, an in situ‐formed Li 6 PS 5 Cl/LiCl/Li 2 S‐LiI internal LEMR activates the S 2− /S n+ (n ≥1) multi‐electron redox reaction beyond the conventional S 2− /S 0 redox reaction while maintaining structural integrity. Concurrently, at the Li anode, an interfacial LiCl/C@LiI/LiCl‐LiI anode LEMR confines Li plating/stripping within the LEMR to suppress lithium dendrites. This dual‐LEMR architecture enables the optimized cells to deliver a capacity retention of 86.3% after 450 cycles at 3.6 mAh cm −2 and 80% after 70 cycles at a high areal capacity of 7.5 mAh cm −2 under a low N/P ratio of 0.78, and to achieve an ultra‐high areal capacity of 32.8 mAh cm −2. This work highlights the potential of anion chemistry as an effective interface engineering strategy to overcome the kinetics and stability limits of all‐solid‐state lithium batteries, and provides a versatile framework for advancing high‐energy ASSLSBs.",
+    "abstract": "All-solid-state lithium-sulfur batteries (ASSLSBs) offer high theoretical energy density, yet their practical viability is impeded by sluggish cathodic redox kinetics and uncontrolled anodic dendrite growth. Here, we address these challenges by a dual-interface engineering strategy that exploits halogen anion migration to in situ construct phase-separated localized electrochemical microreactors (LEMRs) at both electrodes. At the cathode, an in situ-formed Li6PS5Cl/LiCl/Li2S-LiI internal LEMR activates the S2-/Sn+ (n ≥1) multi-electron redox reaction beyond the conventional S2-/S0 redox reaction while maintaining structural integrity. Concurrently, at the Li anode, an interfacial LiCl/C@LiI/LiCl-LiI anode LEMR confines Li plating/stripping within the LEMR to suppress lithium dendrites. This dual-LEMR architecture enables the optimized cells to deliver a capacity retention of 86.3% after 450 cycles at 3.6 mAh cm-2 and 80% after 70 cycles at a high areal capacity of 7.5 mAh cm-2 under a low N/P ratio of 0.78, and to achieve an ultra-high areal capacity of 32.8 mAh cm-2. This work highlights the potential of anion chemistry as an effective interface engineering strategy to overcome the kinetics and stability limits of all-solid-state lithium batteries, and provides a versatile framework for advancing high-energy ASSLSBs.",
     "tags": [
       "Dendrite/interface",
+      "Solid-state LMB",
       "Characterization/modeling"
+    ],
+    "score": 3
+  },
+  {
+    "id": "https://openalex.org/W7240226927",
+    "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries",
+    "authors": "Chunyu Tian, Xin Peng, Chunyang Li, Leilei Liu, Jiaxi Qin, Yongzheng Fang et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-11-26",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71892",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Polymer electrolytes are promising for safe lithium metal batteries, yet their ionic transport is fundamentally limited by polymer segmental dynamics, hindering fast charging and long‐term cycling. Here, we report a microphase‐separated quasi‐solid‐state polymer electrolyte that enables rapid and durable Li + transport through localized coordination regulation. Covalently tethered pyrrolidinium ionic liquid moieties promote lithium salt dissociation while suppressing anion migration, whereas in situ generated thioether linkages weaken Li + ‐polymer interactions and enhance chain flexibility. Their synergistic integration creates a dynamic coordination environment that facilitates low‐energy Li + hopping between adjacent coordination sites, substantially reduced ion transport dependence on polymer segmental dynamics. As a result, the optimized electrolyte delivers a room‐temperature ionic conductivity of 1.13 mS cm −1, a high Li + transference number of 0.82, and a low activation energy of 0.17 eV. The accelerated and homogeneous Li + transport promotes stable lithium deposition, enabling lithium metal batteries with 97.9% capacity retention after 2500 cycles at 10C and stable operation for 400 cycles at 5C even at 120°C. More broadly, this work demonstrates a viable pathway to break the conventional trade‐off between polymer processability and ion‐transport kinetics, offering a new paradigm for high‐performance solid‐state lithium metal batteries.",
+    "tags": [
+      "Electrolyte",
+      "Characterization/modeling"
+    ],
+    "score": 3
+  },
+  {
+    "id": "https://openalex.org/W7240228897",
+    "title": "Dissociation‐Migration Trade‐Off in Gel Polymer Electrolytes Enables Extreme‐Condition Lithium Metal Batteries",
+    "authors": "Daiqian Chen, Jie Wang, Ziheng Zhang, Yu Wu, Hesheng Yu, Fuyong Liu et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-11-26",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71897",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Gel polymer electrolytes (GPEs) are promising for lithium metal batteries (LMBs) under extreme conditions due to their relatively high ionic conductivity, enhanced safety, and intimate electrode contact. Despite these advantages, how polymer chemistry governs Li + transport and interfacial reactions remains poorly understood. Here, we establish a dissociation‐migration trade‐off principle using GPEs incorporating polymer motifs with distinct Li + affinities, revealing that intermediate polymer–Li + interactions balance carrier generation with Li + migration. The optimized GPE achieves an ionic conductivity of 4.78 mS cm −1 and a Li + transference number of 0.88 at 30°C, while suppressing excessive electrolyte decomposition and promoting stable electrode–electrolyte interphases with reduced organic accumulation and more uniform depth distributions of inorganic components. Consequently, Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 cells operate across extreme conditions including −40–80°C, 4.6 V, and 4 C, retaining 80.8% capacity after 1100 cycles at −20°C. Furthermore, a 1 Ah pouch cell delivers 342.7 Wh kg −1 and retains 80.3% capacity after 200 cycles. This work provides a molecular framework for the rational design of GPEs that integrate efficient ion transport with interfacial stability.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Safety"
+    ],
+    "score": 3
+  },
+  {
+    "id": "https://openalex.org/W7240248998",
+    "title": "Cyanoethyl Cellulose‐Mediated Polymer Electrolyte With Fast Li + Transport and Stable Interface for Long‐Cycle Solid‑State Lithium Metal Batteries",
+    "authors": "Zimeng Luo, Weiping Li, Yanan Li, Tian Wang, Xinyu Da, Rui Yu et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-11-26",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71883",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Solid polymer electrolytes (SPEs) are promising for solid‐state lithium metal batteries (SSLMBs) owing to their safety, flexibility, and processability. However, simultaneously achieving fast Li + transport and stable electrode/electrolyte interface remains a great challenge. Herein, a cyanoethyl cellulose (CEC)‐mediated polymer–polymer modulation strategy is proposed to construct high‐performance Poly(vinylidene fluoride) (PVDF)/lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) composite electrolyte (PL‐CEC). Functional CEC effectively disrupts the ordered stacking structure of PVDF chains, while abundant polar cyano groups in CEC precisely modulate the local Li + coordination environment, promote Li salt dissociation and fast Li + migration. The optimized PL‐CEC exhibits high room‐temperature ionic conductivity and superior Li + transference number. Moreover, PL‐CEC stabilizes both electrode interfaces, suppressing Li dendrite growth and high‐voltage electrolyte decomposition. Consequently, Li|PL‐CEC|Li cells realize stable Li plating/stripping for 1400 h at 0.4 mA cm −2 and 0.4 mAh cm −2. Li|PL‐CEC|LiFePO 4 full cells retain 74.2% capacity after 5000 cycles at 2 C and Li|PL‐CEC|LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cells deliver excellent cycling durability and high‐rate capability. Notably, multilayer Li|PL‐CEC|NCM811 pouch cell achieves Ah‐level capacity, demonstrating the practical scalability of PL‐CEC. This work establishes a molecular‐chain engineering strategy to enhance Li + transport and electrode interfacial stability for advanced SPEs toward long‐cycle SSLMBs.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Safety"
+    ],
+    "score": 3
+  },
+  {
+    "id": "https://openalex.org/W7240096140",
+    "title": "Novel Fluorinated Amino‐Ester Electrolyte With Host–Guest Solvation Enables High‐Voltage and Thermally Safe Lithium–Metal Batteries",
+    "authors": "Mingming Fang, Ke Yue, Xinyang Yue, Zhangqin Shi, Zihao Zhang, Xubing Dong et al.",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-11-25",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.75860",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Lithium-metal batteries (LMBs) face critical bottlenecks to high energy density, long cycle life, and thermal safety, mainly due to insufficient oxidation stability and thermal tolerance of solvation structures in conventional carbonate/ether electrolytes. In this work, we develop a host-guest solvation structure via a molecular fluorination strategy based on a tertiary amine-ester scaffold functionalized with trifluoroethyl (CF3CH2─) and hexafluoroisopropyl ((CF3)2CH─) groups, affording two fluorinated solvents: N, N-dimethylcarbamate trifluoroethyl (TFE) and N,N-dimethylcarbamate hexafluoroisopropyl (HFS). The distinct polarity contrast between TFE and HFS delivers functional complementarity: TFE, with strong Lewis basicity, promotes lithium-salt dissociation, while highly fluorinated HFS, with weak solvation ability, accelerates interfacial reduction kinetics through a delocalized charge-transfer mechanism, forming a LiF/Li2O-rich nanocrystalline solid electrolyte interphase. Consequently, in Li||LiNi0.8Co0.1Mn0.1O2 configurations, the as-designed electrolyte enables a 10 Ah pouch cell to stably cycle over 260 cycles with 95.2% capacity retention, and a 4.5 V-charged 22.4 Ah pouch cell delivers an initial energy density of 550 Wh kg-1. The pouch cell also survives nail penetration and exhibits significantly delayed thermal runaway. This amino-ester molecular design offers key insights for developing high-energy, safe LMBs toward practical industrial applications.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB",
+      "Safety"
     ],
     "score": 3
   },
@@ -135,45 +216,6 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7225829713",
-    "title": "Constructing Low‐Friction Ion Transport Pathways in Crosslinked Polymer Electrolyte for Practical Quasi‐Solid‐State Lithium Metal Batteries",
-    "authors": "Shuaishuai Yan, Hao Liu, Wenhui Hou, Yang Lu, Zhang Jia, Xiao Ma et al.",
-    "journal": "Advanced Materials",
-    "journal_rank": 10,
-    "issn": "0935-9648",
-    "date": "2026-11-10",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/adma.75615",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Quasi-solid-state polymer electrolytes are promising candidates for lithium metal batteries (LMBs) with high energy density, but still suffer from sacrificed ionic conductivity caused by electrolyte solidification. Here, by tuning monomer structures with different Li+-affinity, we investigate the decisive role of the segmental solvation ability of the polymer matrix in cation transport. Owing to the overly strong affinity for cations, conventional ether segments significantly decrease the Li+ relaxation rate, and the resulting \"sticky\" polymer chains impede Li+ migration. In contrast, the weakly coordinating segments such as fluorinated ether could effectively minimize coupling with Li+ ions, thereby constructing \"low-friction\" cation transport pathways in crosslinked polymer electrolytes, as reflected by the nearly unchanged Li+ relaxation kinetics and high ionic conductivity. Therefore, the industrial Li metal pouch cells achieve excellent comprehensive electrochemical performance under harsh lean-electrolyte conditions, with electrolyte dosage even as low as 1.3 g Ah-1. The 2 Ah NCM811/Li cell exhibits an extended lifespan beyond 520 cycles and maintains stable operation across a wide temperature range from -50°C to +90°C. The 8.7 Ah NCM955/Li cell delivers 550 Wh kg-1 energy density and demonstrates impressive cycling stability over 260 cycles. This work could inspire fundamental understanding and further development toward practical LMBs.",
-    "tags": [
-      "Electrolyte",
-      "Solid-state LMB"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7225703764",
-    "title": "Competitive Solvation Structure in a Deep Eutectic Electrolyte Enables High‐Voltage LiCoO 2 ‐Based Pouch Cells With 5000‐Cycle Stability",
-    "authors": "Huijie Tian, Erlei Zhang, Jialin Wang, Qing Li, Yunyun Lei, Hao Wu et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-10",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71818",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Anion‐rich solvation structures improve interfacial stability but often impede Li + desolvation, limiting fast‐charging and low‐temperature performance in high‐voltage lithium metal batteries. Unlike conventional high‐concentration or weakly solvating electrolytes, we propose a deep eutectic electrolyte (DEE) using succinonitrile (SN) and dimethyl sulfone (MSM) with competitive coordination capability. This design shifts the Li + solvation from aggregate clusters (AGGs) to a balanced AGGs/contact ion pairs (CIPs) distribution, which lowers the Li + desolvation energy barrier, enhances the transport kinetics, and endows the DEE with an ionic conductivity of 3.87 mS cm −1 and a Li + transference number of 0.81. MSM moderates excessive SN coordination, suppressing parasitic reactions on the anode, thereby enabling stable Li plating/stripping for 6800 h. A lithium bis(trifluoromethanesulfonyl)imide (LiTFSI)/lithium difluoro(oxalato)borate (LiDFOB) dual‐salt system further optimizes interfacial chemistry, yielding a bilayer solid electrolyte interphase comprising an inorganic‐rich inner layer and a flexible organic outer layer. LiCoO 2 ||Li cells retain 97.1% capacity after 1000 cycles at 5C (3.0–4.5 V) and operate stably at −10°C. A 3.0 Ah LiCoO 2 ||Li pouch cell further delivers a high energy density of 417 Wh kg −1, and LiCoO 2 ||graphite pouch cells sustain long‐term durability over 5000 cycles. This competitive solvation strategy effectively harmonizes kinetics and interfacial robustness for high‐voltage, fast‐charging DEEs.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB"
-    ],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7225452314",
     "title": "Ultra‐High Ionic Conductivity Sulfide‐Based Composite Membranes Paired With Stable Interfacial Layer Enables High‐Energy‐Density All‐Solid‐State Batteries",
     "authors": "Yang Li, Jiachen Hu, Huan Li, Xu Zhao, Peng Lei, Xiaoxue Zhao et al.",
@@ -233,6 +275,27 @@
       "Plating/stripping",
       "Safety",
       "Characterization/modeling"
+    ],
+    "score": 3
+  },
+  {
+    "id": "https://openalex.org/W7224100176",
+    "title": "Mechanically‐Driven Reconstruction of Lithium Metal for Stable All‐Solid‐State Batteries",
+    "authors": "Yujian Sun, Hugo Celio, Arumugam Manthiram",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-10-27",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.75548",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Dendrite growth at lithium-metal anode remains a critical bottleneck in sulfide-based all-solid-state batteries (ASSBs). Current approaches often rely on alloy anodes that compromise energy density or artificial interlayers, introducing additional processing complexity. Herein, we show that accumulated deformation imposed by repeated folding and rolling mechanically reconstructs commercial Li from surface to bulk, replacing a rough carbonate-rich surface and mixed texture with a refined oxide-passivated surface and a strongly Li(200)-preferred texture. At low and medium folding degrees, surface refinement and renewal of the native passivation layer improve solid-solid contact and interfacial Li-ion transport, but remain insufficient to prevent short circuiting, whereas high-degree reconstruction drives texture homogenization, reduces spatial variations in local interfacial response, and synchronizes Li recession and advancement across the rigid Li | solid-state electrolyte interface. The synchronous interface motion suppresses differential recession and void formation during stripping, while mitigating dendritic Li growth during plating. As a result, Li | LPSCl1.5 | NMC811 full cells achieve 79.3% capacity retention after 1000 cycles at C/2 rate, support 7.4 mA h cm-2 operation with 0.05% decay per cycle, and cycle stably below 0.5 MPa. These findings establish mechanical reconstruction as a direct materials-level strategy for stabilizing Li metal in sulfide-based ASSBs.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB",
+      "Safety"
     ],
     "score": 3
   },
