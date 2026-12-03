@@ -1,5 +1,26 @@
 [
   {
+    "id": "https://openalex.org/W7242106153",
+    "title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
+    "authors": "Zhenqi Song, Xin Pu Shen, Yanjiao Ma, Ke Wang, Chiyu Zhang, Aina Zhang et al.",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-12-02",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.75930",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Employing lithium metal anodes in sulfide solid-state batteries under low pressure requires overcoming interfacial electron delocalization, charge-transport mismatch, and electro-chemo-mechanical incompatibility with sulfide solid electrolytes, collectively driving parasitic reactions and dendritic growth. Here, we propose an electronic spatial confinement strategy that regulates interfacial electrochemistry through reconstruction of carbon conjugation networks and electron-withdrawing functionalities. The resulting carbonaceous interlayer localizes electrons while preserving rapid Li+ transport, enabling decoupled ion/electron transport, homogeneous Li deposition, and a stable lithiated phase. Simultaneously, structural disorder generates a compliant framework that improves interfacial contact and accommodates stress fluctuations. Together, these effects enhance electro-chemo-mechanical compatibility and reduce dependence on external pressure. As a result, symmetric cells operate for over 2500 h at 2 mA cm-2. Under a low pressure (∼1.5 MPa) and high cathode loading, LiCoO2-based solid-state lithium metal batteries maintain ∼150 mAh g-1 with ∼100% capacity retention over 800 cycles, outperforming previously reported systems. These findings establish electronic spatial confinement as a general design principle for stabilizing lithium metal interfaces and enabling practical low-pressure solid-state batteries.",
+    "tags": [
+      "Li metal anode",
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB"
+    ],
+    "score": 6
+  },
+  {
     "id": "https://openalex.org/W7241662462",
     "title": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements",
     "authors": "Yuhao Wang, Yang Shao‐Horn, Ju Li, Weiran Zhang",
