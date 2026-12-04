@@ -62,22 +62,21 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7240248998",
-    "title": "Cyanoethyl Cellulose‐Mediated Polymer Electrolyte With Fast Li + Transport and Stable Interface for Long‐Cycle Solid‑State Lithium Metal Batteries",
-    "authors": "Zimeng Luo, Weiping Li, Yanan Li, Tian Wang, Xinyu Da, Rui Yu et al.",
+    "id": "https://openalex.org/W7240226927",
+    "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries",
+    "authors": "Chunyu Tian, Xin Peng, Chunyang Li, Leilei Liu, Jiaxi Qin, Yongzheng Fang et al.",
     "journal": "Advanced Energy Materials",
     "journal_rank": 12,
     "issn": "1614-6832",
     "date": "2026-11-26",
     "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71883",
+    "doi_url": "https://doi.org/10.1002/aenm.71892",
     "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Solid polymer electrolytes (SPEs) are promising for solid‐state lithium metal batteries (SSLMBs) owing to their safety, flexibility, and processability. However, simultaneously achieving fast Li + transport and stable electrode/electrolyte interface remains a great challenge. Herein, a cyanoethyl cellulose (CEC)‐mediated polymer–polymer modulation strategy is proposed to construct high‐performance Poly(vinylidene fluoride) (PVDF)/lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) composite electrolyte (PL‐CEC). Functional CEC effectively disrupts the ordered stacking structure of PVDF chains, while abundant polar cyano groups in CEC precisely modulate the local Li + coordination environment, promote Li salt dissociation and fast Li + migration. The optimized PL‐CEC exhibits high room‐temperature ionic conductivity and superior Li + transference number. Moreover, PL‐CEC stabilizes both electrode interfaces, suppressing Li dendrite growth and high‐voltage electrolyte decomposition. Consequently, Li|PL‐CEC|Li cells realize stable Li plating/stripping for 1400 h at 0.4 mA cm −2 and 0.4 mAh cm −2. Li|PL‐CEC|LiFePO 4 full cells retain 74.2% capacity after 5000 cycles at 2 C and Li|PL‐CEC|LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cells deliver excellent cycling durability and high‐rate capability. Notably, multilayer Li|PL‐CEC|NCM811 pouch cell achieves Ah‐level capacity, demonstrating the practical scalability of PL‐CEC. This work establishes a molecular‐chain engineering strategy to enhance Li + transport and electrode interfacial stability for advanced SPEs toward long‐cycle SSLMBs.",
+    "open_access": false,
+    "abstract": "Polymer electrolytes are promising for safe lithium metal batteries, yet their ionic transport is fundamentally limited by polymer segmental dynamics, hindering fast charging and long‐term cycling. Here, we report a microphase‐separated quasi‐solid‐state polymer electrolyte that enables rapid and durable Li + transport through localized coordination regulation. Covalently tethered pyrrolidinium ionic liquid moieties promote lithium salt dissociation while suppressing anion migration, whereas in situ generated thioether linkages weaken Li + ‐polymer interactions and enhance chain flexibility. Their synergistic integration creates a dynamic coordination environment that facilitates low‐energy Li + hopping between adjacent coordination sites, substantially reduced ion transport dependence on polymer segmental dynamics. As a result, the optimized electrolyte delivers a room‐temperature ionic conductivity of 1.13 mS cm −1, a high Li + transference number of 0.82, and a low activation energy of 0.17 eV. The accelerated and homogeneous Li + transport promotes stable lithium deposition, enabling lithium metal batteries with 97.9% capacity retention after 2500 cycles at 10C and stable operation for 400 cycles at 5C even at 120°C. More broadly, this work demonstrates a viable pathway to break the conventional trade‐off between polymer processability and ion‐transport kinetics, offering a new paradigm for high‐performance solid‐state lithium metal batteries.",
     "tags": [
-      "Dendrite/interface",
       "Electrolyte",
-      "Safety"
+      "Characterization/modeling"
     ],
     "score": 3
   },
@@ -102,21 +101,22 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7240226927",
-    "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries",
-    "authors": "Chunyu Tian, Xin Peng, Chunyang Li, Leilei Liu, Jiaxi Qin, Yongzheng Fang et al.",
+    "id": "https://openalex.org/W7240248998",
+    "title": "Cyanoethyl Cellulose‐Mediated Polymer Electrolyte With Fast Li + Transport and Stable Interface for Long‐Cycle Solid‑State Lithium Metal Batteries",
+    "authors": "Zimeng Luo, Weiping Li, Yanan Li, Tian Wang, Xinyu Da, Rui Yu et al.",
     "journal": "Advanced Energy Materials",
     "journal_rank": 12,
     "issn": "1614-6832",
     "date": "2026-11-26",
     "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71892",
+    "doi_url": "https://doi.org/10.1002/aenm.71883",
     "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Polymer electrolytes are promising for safe lithium metal batteries, yet their ionic transport is fundamentally limited by polymer segmental dynamics, hindering fast charging and long‐term cycling. Here, we report a microphase‐separated quasi‐solid‐state polymer electrolyte that enables rapid and durable Li + transport through localized coordination regulation. Covalently tethered pyrrolidinium ionic liquid moieties promote lithium salt dissociation while suppressing anion migration, whereas in situ generated thioether linkages weaken Li + ‐polymer interactions and enhance chain flexibility. Their synergistic integration creates a dynamic coordination environment that facilitates low‐energy Li + hopping between adjacent coordination sites, substantially reduced ion transport dependence on polymer segmental dynamics. As a result, the optimized electrolyte delivers a room‐temperature ionic conductivity of 1.13 mS cm −1, a high Li + transference number of 0.82, and a low activation energy of 0.17 eV. The accelerated and homogeneous Li + transport promotes stable lithium deposition, enabling lithium metal batteries with 97.9% capacity retention after 2500 cycles at 10C and stable operation for 400 cycles at 5C even at 120°C. More broadly, this work demonstrates a viable pathway to break the conventional trade‐off between polymer processability and ion‐transport kinetics, offering a new paradigm for high‐performance solid‐state lithium metal batteries.",
+    "open_access": true,
+    "abstract": "Solid polymer electrolytes (SPEs) are promising for solid‐state lithium metal batteries (SSLMBs) owing to their safety, flexibility, and processability. However, simultaneously achieving fast Li + transport and stable electrode/electrolyte interface remains a great challenge. Herein, a cyanoethyl cellulose (CEC)‐mediated polymer–polymer modulation strategy is proposed to construct high‐performance Poly(vinylidene fluoride) (PVDF)/lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) composite electrolyte (PL‐CEC). Functional CEC effectively disrupts the ordered stacking structure of PVDF chains, while abundant polar cyano groups in CEC precisely modulate the local Li + coordination environment, promote Li salt dissociation and fast Li + migration. The optimized PL‐CEC exhibits high room‐temperature ionic conductivity and superior Li + transference number. Moreover, PL‐CEC stabilizes both electrode interfaces, suppressing Li dendrite growth and high‐voltage electrolyte decomposition. Consequently, Li|PL‐CEC|Li cells realize stable Li plating/stripping for 1400 h at 0.4 mA cm −2 and 0.4 mAh cm −2. Li|PL‐CEC|LiFePO 4 full cells retain 74.2% capacity after 5000 cycles at 2 C and Li|PL‐CEC|LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cells deliver excellent cycling durability and high‐rate capability. Notably, multilayer Li|PL‐CEC|NCM811 pouch cell achieves Ah‐level capacity, demonstrating the practical scalability of PL‐CEC. This work establishes a molecular‐chain engineering strategy to enhance Li + transport and electrode interfacial stability for advanced SPEs toward long‐cycle SSLMBs.",
     "tags": [
+      "Dendrite/interface",
       "Electrolyte",
-      "Characterization/modeling"
+      "Safety"
     ],
     "score": 3
   },
