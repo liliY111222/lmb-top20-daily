@@ -1,5 +1,42 @@
 [
   {
+    "id": "https://openalex.org/W7242567191",
+    "title": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures",
+    "authors": "Yuyang Wang, Songmei Li, Rongrong Guo, Siying Dong, Shubin Yang, Bin Li",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-04",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71919",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Anode‐free solid‐state lithium metal batteries represent a critical pathway for advancing high‐energy‐density storage systems, driven by their near‐theoretical energy densities, high intrinsic safety, and potential cost advantages. However, the practical application of anode‐free architectures is severely hindered by interfacial issues, specifically side reactions and the irreversibility of lithium plating and stripping. These interfacial issues induce the extensive accumulation of dead lithium, ultimately leading to rapid capacity fade. consequently, elucidating the fundamental causes of such interfacial failures is a prerequisite for the realization of long‐term stable cycling. motivated by this critical need, this review focuses on the fundamental nature of solid‐solid interfacial failures in anode‐free systems, systematically elucidating the mechanisms of interfacial degradation and irreversible active lithium loss governed by the multi‐field coupling of thermodynamics, kinetics, and mechanics. To address these failure mechanisms, three interfacial stabilization strategies are highlighted, encompassing solid electrolyte modification, current collector engineering, and multifunctional artificial interlayer design. Finally, to drive the transition of anode‐free systems from fundamental research to large‐scale commercialization, a systematic outlook on future research directions is presented, providing theoretical foundations and engineering insights to overcome technological bottlenecks and accelerate practical implementation.",
+    "tags": [
+      "Plating/stripping",
+      "Electrolyte",
+      "Solid-state LMB",
+      "Safety"
+    ],
+    "score": 6
+  },
+  {
+    "id": "https://openalex.org/W7242568155",
+    "title": "Unraveling the Performance Boundaries of TiNb 2 O 7 in Lithium Batteries for Drone Applications",
+    "authors": "Xuhao Wang, Yan Chai, 蒋杭斌, Jihui Lang, Zhenyao Wei, Man Wang et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-04",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71900",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Unmanned aircraft systems (UAS) for aerial photography, inspection, and agricultural applications require high power for vertical maneuvers, long cycle life, and fast charging capability. TiNb 2 O 7 (TNO) has emerged as a promising electrode material with exceptional fast‐charging capability and cycling stability, yet its performance boundaries under realistic drone conditions remain unexplored. Here we systematically compare TNO‐based lithium metal batteries (LMBs) and lithium‐ion batteries (LIBs) under practical drone mission profiles. Both configurations deliver comparable stack‐level energy density, with power density determined by the maximum sustainable rate. Critically, the performance of high‐loading TNO in full‐cells is largely dictated by the counter electrode. The TNO‐based LMB suffers from limited fast‐charging and rapid fade (80–600 drone cycles even at 0.2 C) due to Li anode instability. The TNO‐based LIB paired with high‐nickel cathodes achieves 400–800 drone cycles under 1 C charging but remains constrained by cathode degradation. In stark contrast, the TNO||LFP LIB delivers ultra‐long operational life of 18 900 cycles at extreme fast charge/discharge of 6 C and 3000 drone cycles. Pouch cell validation confirms its practical feasibility, positioning it as the most balanced and reliable configuration for current UAS applications and providing a reference for developing future batteries tailored to UAS.",
+    "tags": [],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7242106153",
     "title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
     "authors": "Zhenqi Song, Xin Pu Shen, Yanjiao Ma, Ke Wang, Chiyu Zhang, Aina Zhang et al.",
