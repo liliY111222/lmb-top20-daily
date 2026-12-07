@@ -99,25 +99,6 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7240226927",
-    "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries",
-    "authors": "Chunyu Tian, Xin Peng, Chunyang Li, Leilei Liu, Jiaxi Qin, Yongzheng Fang et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-26",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71892",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Polymer electrolytes are promising for safe lithium metal batteries, yet their ionic transport is fundamentally limited by polymer segmental dynamics, hindering fast charging and long‐term cycling. Here, we report a microphase‐separated quasi‐solid‐state polymer electrolyte that enables rapid and durable Li + transport through localized coordination regulation. Covalently tethered pyrrolidinium ionic liquid moieties promote lithium salt dissociation while suppressing anion migration, whereas in situ generated thioether linkages weaken Li + ‐polymer interactions and enhance chain flexibility. Their synergistic integration creates a dynamic coordination environment that facilitates low‐energy Li + hopping between adjacent coordination sites, substantially reduced ion transport dependence on polymer segmental dynamics. As a result, the optimized electrolyte delivers a room‐temperature ionic conductivity of 1.13 mS cm −1, a high Li + transference number of 0.82, and a low activation energy of 0.17 eV. The accelerated and homogeneous Li + transport promotes stable lithium deposition, enabling lithium metal batteries with 97.9% capacity retention after 2500 cycles at 10C and stable operation for 400 cycles at 5C even at 120°C. More broadly, this work demonstrates a viable pathway to break the conventional trade‐off between polymer processability and ion‐transport kinetics, offering a new paradigm for high‐performance solid‐state lithium metal batteries.",
-    "tags": [
-      "Electrolyte",
-      "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7240228897",
     "title": "Dissociation‐Migration Trade‐Off in Gel Polymer Electrolytes Enables Extreme‐Condition Lithium Metal Batteries",
     "authors": "Daiqian Chen, Jie Wang, Ziheng Zhang, Yu Wu, Hesheng Yu, Fuyong Liu et al.",
@@ -158,23 +139,21 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7240096140",
-    "title": "Novel Fluorinated Amino‐Ester Electrolyte With Host–Guest Solvation Enables High‐Voltage and Thermally Safe Lithium–Metal Batteries",
-    "authors": "Mingming Fang, Ke Yue, Xinyang Yue, Zhangqin Shi, Zihao Zhang, Xubing Dong et al.",
-    "journal": "Advanced Materials",
-    "journal_rank": 10,
-    "issn": "0935-9648",
-    "date": "2026-11-25",
+    "id": "https://openalex.org/W7240226927",
+    "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries",
+    "authors": "Chunyu Tian, Xin Peng, Chunyang Li, Leilei Liu, Jiaxi Qin, Yongzheng Fang et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-11-26",
     "year": 2026,
-    "doi_url": "https://doi.org/10.1002/adma.75860",
+    "doi_url": "https://doi.org/10.1002/aenm.71892",
     "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Lithium-metal batteries (LMBs) face critical bottlenecks to high energy density, long cycle life, and thermal safety, mainly due to insufficient oxidation stability and thermal tolerance of solvation structures in conventional carbonate/ether electrolytes. In this work, we develop a host-guest solvation structure via a molecular fluorination strategy based on a tertiary amine-ester scaffold functionalized with trifluoroethyl (CF3CH2─) and hexafluoroisopropyl ((CF3)2CH─) groups, affording two fluorinated solvents: N, N-dimethylcarbamate trifluoroethyl (TFE) and N,N-dimethylcarbamate hexafluoroisopropyl (HFS). The distinct polarity contrast between TFE and HFS delivers functional complementarity: TFE, with strong Lewis basicity, promotes lithium-salt dissociation, while highly fluorinated HFS, with weak solvation ability, accelerates interfacial reduction kinetics through a delocalized charge-transfer mechanism, forming a LiF/Li2O-rich nanocrystalline solid electrolyte interphase. Consequently, in Li||LiNi0.8Co0.1Mn0.1O2 configurations, the as-designed electrolyte enables a 10 Ah pouch cell to stably cycle over 260 cycles with 95.2% capacity retention, and a 4.5 V-charged 22.4 Ah pouch cell delivers an initial energy density of 550 Wh kg-1. The pouch cell also survives nail penetration and exhibits significantly delayed thermal runaway. This amino-ester molecular design offers key insights for developing high-energy, safe LMBs toward practical industrial applications.",
+    "open_access": false,
+    "abstract": "Polymer electrolytes are promising for safe lithium metal batteries, yet their ionic transport is fundamentally limited by polymer segmental dynamics, hindering fast charging and long‐term cycling. Here, we report a microphase‐separated quasi‐solid‐state polymer electrolyte that enables rapid and durable Li + transport through localized coordination regulation. Covalently tethered pyrrolidinium ionic liquid moieties promote lithium salt dissociation while suppressing anion migration, whereas in situ generated thioether linkages weaken Li + ‐polymer interactions and enhance chain flexibility. Their synergistic integration creates a dynamic coordination environment that facilitates low‐energy Li + hopping between adjacent coordination sites, substantially reduced ion transport dependence on polymer segmental dynamics. As a result, the optimized electrolyte delivers a room‐temperature ionic conductivity of 1.13 mS cm −1, a high Li + transference number of 0.82, and a low activation energy of 0.17 eV. The accelerated and homogeneous Li + transport promotes stable lithium deposition, enabling lithium metal batteries with 97.9% capacity retention after 2500 cycles at 10C and stable operation for 400 cycles at 5C even at 120°C. More broadly, this work demonstrates a viable pathway to break the conventional trade‐off between polymer processability and ion‐transport kinetics, offering a new paradigm for high‐performance solid‐state lithium metal batteries.",
     "tags": [
-      "Dendrite/interface",
       "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
+      "Characterization/modeling"
     ],
     "score": 3
   },
@@ -197,26 +176,6 @@
       "Solid-state LMB",
       "Safety",
       "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7237343521",
-    "title": "Al/F Co‐Doped Sulfide Electrolyte for Durable All‐Solid‐State Lithium‐Organic Batteries",
-    "authors": "Menglin Li, Shuo Xu, Weili Wang, Chenchen Wang, Weiwei Huang, Kai Zhang et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-21",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71853",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Carbonyl‐containing organic cathodes offer a sustainable route to high‐energy storage, but their reaction with conventional sulfide electrolytes (SEs) causes interfacial degradation in all‐solid‐state lithium‐metal batteries (ASSLMBs). Here we develop an electrolyte‐first strategy that stabilizes both carbonyl cathodes and lithium metal through dual‐site Al/F substitution of an argyrodite SE, Li 5.7 Al 0.1 P 0.9 S 4.5 Cl 1.2 F 0.3 (LPSC‐AF). Hard‐soft acid‐base theory (HSAB) guided local‐bonding reconstruction increases the basicity and hard‐base character of SE ligands, strengthens P‐S coordination and passivates reactive P‐centered sites. Consequently, the 1,2,5,6‐anthracenetetrone (ATO) adsorption energy decreases from −4.41 to −0.15 eV, suppressing interfacial acid‐base coordination, nucleophilic attack and coupled redox reactions. LPSC‐AF retains an ionic conductivity of 3.8 mS cm −1 and supports stable lithium plating/stripping for over 3000 h. ATO‐based ASSLMBs deliver 358.3 mAh g −1 with 100% initial Coulombic efficiency and retain 81% capacity after 2000 cycles at 5 C and 60°C. The approach is also applicable to C4Q cathodes, establishing HSAB‐guided SEs redesign as a route to stable all‐solid‐state lithium‐organic batteries.",
-    "tags": [
-      "Plating/stripping",
-      "Electrolyte",
-      "Solid-state LMB"
     ],
     "score": 3
   },
