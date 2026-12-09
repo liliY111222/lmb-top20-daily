@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://openalex.org/W7247653897",
+    "title": "Dual Ion‐Dipole Bridging Gel Polymer Electrolyte for Wide‑Temperature Lithium Metal Batteries",
+    "authors": "Shuai Zhao, Tian Chen, Xuanfeng Chen, Ming Hao, Feixiang Wu",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-12-06",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.75982",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Wide-temperature gel polymer electrolytes (WTGPEs) are hindered by solvation instability and interfacial degradation from -40°C to 60°C. Conventional Li+-polymer coordination fails to regulate anion participation, causing high desolvation barriers at low temperatures and severe side reactions at elevated temperatures. Herein, we propose a dual-terminal ion-dipole synergistic anchoring strategy and design a dual ion-dipole bridging gel polymer electrolyte (DIDBGPE) using tris(2,2,2-trifluoroethyl) phosphate (TFEP) as a bifunctional bridging solvent. The P = O headgroup of TFEP preferentially coordinates to Li+, displacing other solvents from the solvation sheath and weakening Li+-polymer binding. Simultaneously, the ─CF3 tails attract BF4 - and PO2F2 - anions toward Li+ via ion-dipole interactions, enriching anion population in the solvation structure and reducing the desolvation energy barrier. Upon interfacial decomposition, TFEP and dragged anions generate a dual-source enrichment effect, constructing a uniform F/B/P-enriched inorganic SEI and a LiF-dominant CEI. Consequently, Li||NCM811 cells deliver reversible capacities of 121.9 and 224.8 mAh g-1 at -40°C and 60°C, with excellent rate capability. Furthermore, a 1.4 Ah pouch cell achieves 292 Wh kg-1 and stable cycling over 100 cycles, demonstrating the practical potential of DIDBGPE. This work establishes a dual ion-dipole bridged solvation paradigm, providing a distinctive pathway for the development of WTGPEs.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7242567191",
     "title": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures",
     "authors": "Yuyang Wang, Songmei Li, Rongrong Guo, Siying Dong, Shubin Yang, Bin Li",
@@ -154,27 +173,6 @@
     "tags": [
       "Electrolyte",
       "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7240096140",
-    "title": "Novel Fluorinated Amino‐Ester Electrolyte With Host–Guest Solvation Enables High‐Voltage and Thermally Safe Lithium–Metal Batteries",
-    "authors": "Mingming Fang, Ke Yue, Xinyang Yue, Zhangqin Shi, Zihao Zhang, Xubing Dong et al.",
-    "journal": "Advanced Materials",
-    "journal_rank": 10,
-    "issn": "0935-9648",
-    "date": "2026-11-25",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/adma.75860",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Lithium-metal batteries (LMBs) face critical bottlenecks to high energy density, long cycle life, and thermal safety, mainly due to insufficient oxidation stability and thermal tolerance of solvation structures in conventional carbonate/ether electrolytes. In this work, we develop a host-guest solvation structure via a molecular fluorination strategy based on a tertiary amine-ester scaffold functionalized with trifluoroethyl (CF3CH2─) and hexafluoroisopropyl ((CF3)2CH─) groups, affording two fluorinated solvents: N, N-dimethylcarbamate trifluoroethyl (TFE) and N,N-dimethylcarbamate hexafluoroisopropyl (HFS). The distinct polarity contrast between TFE and HFS delivers functional complementarity: TFE, with strong Lewis basicity, promotes lithium-salt dissociation, while highly fluorinated HFS, with weak solvation ability, accelerates interfacial reduction kinetics through a delocalized charge-transfer mechanism, forming a LiF/Li2O-rich nanocrystalline solid electrolyte interphase. Consequently, in Li||LiNi0.8Co0.1Mn0.1O2 configurations, the as-designed electrolyte enables a 10 Ah pouch cell to stably cycle over 260 cycles with 95.2% capacity retention, and a 4.5 V-charged 22.4 Ah pouch cell delivers an initial energy density of 550 Wh kg-1. The pouch cell also survives nail penetration and exhibits significantly delayed thermal runaway. This amino-ester molecular design offers key insights for developing high-energy, safe LMBs toward practical industrial applications.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
     ],
     "score": 3
   },
