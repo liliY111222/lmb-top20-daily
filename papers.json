@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://openalex.org/W7248871455",
+    "title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries",
+    "authors": "Yaejin Kim, Yechan Kim, Bonhyeop Koo, Chang‐Eui Yang, Sewon Eom, Haejin Jo et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-07",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71921",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Practical lithium metal batteries (LMBs) require electrolytes that are safe and stable across wide temperature and voltage ranges. Here, a sulfone‐based crystallinity gap electrolyte (S‐CGE) design is presented to stabilize the liquid phase over an exceptionally broad range from −80 to +160°C. This is achieved by suppressing both solvent‐ and salt‐driven crystallization through balanced Li + coordination by solvents and anions. Via strategic co‐solvent engineering, the optimized S‐CGE (DGAF) delivers a high Li + transference number (0.77) and facilitates the formation of robust LiF‐ and S/N‐rich interphases. Combined with its intrinsic nonflammability and an extended electrochemical window up to 5.4 V vs. Li + /Li, DGAF ensures stable operation under demanding conditions. Consequently, Li||NCM cells (20 µm Li; 3 mAh cm −2 LiNi 0.7 Co 0.1 Mn 0.2 O 2 and LiNi 0.8 Co 0.1 Mn 0.1 O 2) demonstrate favorable electrochemical performance from −40 to +80°C and under high‐voltage conditions, delivering 70.4% of the room temperature capacity at −40°C and retaining 73.3% capacity after 200 cycles at 80°C and 92.5% after 100 cycles at 4.5 V. These results establish the crystallinity gap as a practical electrolyte design principle for reliable, high‐voltage, and all‐climate energy storage systems.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7247653897",
     "title": "Dual Ion‐Dipole Bridging Gel Polymer Electrolyte for Wide‑Temperature Lithium Metal Batteries",
     "authors": "Shuai Zhao, Tian Chen, Xuanfeng Chen, Ming Hao, Feixiang Wu",
@@ -177,28 +196,6 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7239422740",
-    "title": "Function‐Decoupled Dual‐Anion Doping via Site‐Preferential Regulation Enables High‐Performance Lithium Argyrodite Electrolytes",
-    "authors": "Yaru Shi, Libin Hu, Qiuhong Li, Wenhao Fang, Zheng Zhang, Xiaoyu Liu et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-23",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71857",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "All‐solid‐state lithium metal batteries adopting argyrodite‐type sulfide solid‐state electrolytes (SSEs) offer enhanced safety and energy density, yet face challenges in balancing ionic conductivity, air stability and interfacial compatibility. Herein, we pioneer a precursor‐directed site‐preferential dual‐anion doping strategy to address these trade‐offs. Density functional theory (DFT) calculations reveal the oxygen precursor dictates the predominant anion occupancy: Li 2 O kinetically favors O at the 4d sites, whereas P 2 O 5 preferentially directs O to the 16e sites. Guided by this principle, Li 6 PS 4.2 O 0.4 Se 0.4 Cl (LPSOSeCl) SSEs is designed, wherein O preferentially enriches 16e sites to enhance air stability and widen the electrochemical window for high‐voltage cathode compatibility, whereas Se preferentially enriches 4d sites to compensate ionic conductivity and promote a Li 2 Se/Li 2 O‐rich interphase for dendrite suppression. Ab initio molecular dynamics (AIMD) simulations combined with radial distribution functions (RDFs) further reveal that the Se/O co‐doping facilitates the formation of a stable Li/SSE interface, significantly inhibiting LPSOSeCl SSE reduction. The resulting LPSOSeCl SSE achieves high ionic conductivity, excellent moist air stability and remarkable critical current density (CCD) of 2.6 mA cm −2. The Li||Li symmetric cells demonstrate ultralong cycling stability over 4000 h at 0.2 mA cm −2 and LiNi 0.8 Co 0.1 Mn 0.1 O 2 full cells rentain 70.7% capacity retention after 500 cycles at 0.3C.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety",
-      "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7225987107",
     "title": "Li–B–Mg Composite Foils With a LiB 0.88 Microrod Array Enable Ultrathin Self‐Supporting Lithium Metal Anodes",
     "authors": "Xinghao Zhang, Xiaosong Xiong, Jie Wang, Xinying Wang, Shengyao Luo, Xi Liu et al.",
@@ -260,6 +257,27 @@
     "score": 3
   },
   {
+    "id": "https://openalex.org/W7225867523",
+    "title": "High-Performance Lithium Metal Anodes Enabled by Multi-dimensional Host Materials",
+    "authors": "Xiaoyan Chen, De Gao, Tao Li, Hang Ge, Paul Kim-Ho Chu, Kaifu Huo",
+    "journal": "Advanced Powder Materials",
+    "journal_rank": 13,
+    "issn": "2772-834X",
+    "date": "2026-11-01",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1016/j.apmate.2026.100485",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Lithium (Li) metal anodes are critical for next-generation high-energy-density batteries, yet their practical application is limited by dendritic Li growth, unstable interfaces, and large volume fluctuations during cycling. Multi-dimensional host materials offer a promising route to suppress dendrite formation and accommodate volume changes, thereby enabling high-performance Li metal anodes. This review presents a dimension-based design framework for Li metal hosts, spanning 0D to 3D architectures and multi-dimensional composites. The framework links host dimensionality to lithiophilicity, ion/electron transport, Li nucleation and growth, interfacial evolution, and structural accommodation, and identifies the characteristic advantages, limitations, and trade-offs of each architecture. Crucially, these dimension-dependent effects are not isolated. Electrolyte chemistry, electric double layer structure, and solid electrolyte interphase formation collectively govern Li + desolvation, interfacial transport, nucleation, and reversibility, even in 3D and multi-dimensional hosts. We therefore discuss host architecture within the broader context in which host design and electrolyte engineering are complementary strategies rather than independent solutions, comparing the roles and limitations of different dimensional designs. Electrochemical performances are compared under explicitly stated testing conditions, including current density, areal capacity, cell configuration, electrolyte composition, and cycling stability. Finally, we outline key challenges and propose design principles for integrating dimensional regulation, interfacial chemistry, and functional complementarity toward high-performance Li metal batteries.",
+    "tags": [
+      "Li metal anode",
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB"
+    ],
+    "score": 9
+  },
+  {
     "id": "https://openalex.org/W7224774526",
     "title": "Operando Mapping of Population Phase Separation and Lithium‐Plating Dynamics in Graphite Electrode Using Optical Microscopy and Microstructure Modeling",
     "authors": "Heng Huang, Yang Li, Xuekun Lu, Xinyu Liu, Yang Li, Huanyue Zhang et al.",
@@ -297,48 +315,6 @@
       "Electrolyte",
       "Solid-state LMB",
       "Safety"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7223787443",
-    "title": "Bifunctional Additive Enabled Thermoresponsive Electrolytes With Dual‐Mode Manipulation Toward Safe Lithium Metal Batteries",
-    "authors": "Xue Yang, Xiao Hang Guo, Ming Hui Zhang, Yu Hao Huang, Yong Li, Bao Ning Zhu et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-10-27",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71759",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Thermal safety issues arising from electrolyte instability at elevated temperatures pose a critical challenge for lithium (Li) metal batteries (LMBs). Thermoresponsive electrolytes offer a promising solution, yet battery systems with high‐rate capability and reliable thermal protection have not been realized. Herein, we introduce a bifunctional LiNO 3 additive into a high‐volume‐fraction vinylene carbonate‐based thermoresponsive electrolyte (HVCE‐N) to enhance the performance of LMBs at room and elevated temperatures. Notably, the introduction of the LiNO 3 additive modifies the solvation structure of Li + and forms a Li 3 N/LiN x O y solid electrolyte interface with high ionic conductivity. Under thermal shock, HVCE‐N undergoes a rapid liquid‐to‐solid phase transition upon free radical polymerization to form a polymer network. More importantly, LiNO 3 can regulate the free radical concentration to control the degree of polymerization, thereby preserving high ion transport capability even after phase transition. As a result, a Li||NCM811 cell based on HVCE‐N exhibits high‐rate performance from 1C to 10C, and stable cycling at 100°C. When subjected to a thermal shock of 200°C, HVCE‐N suppresses thermal runaway for Li||NCM811 pouch cell. This electrolyte design offers a new strategy to develop highly safe LMBs with high‐rate performance.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7223990995",
-    "title": "Redirecting Bond Cleavage in Sacrificial Prelithiation via Dual‐Side Separator Engineering for Anode‐Free Lithium Batteries",
-    "authors": "Junyu Zhang, Xiangrui Tian, Jiawen Tang, Yunsong Li, Wenzhuo Tan, Peiwen Fan et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-10-27",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71761",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Anode‐free lithium metal batteries (AFLMBs) promise extreme gravimetric and volumetric energy densities but suffer from irreversible active lithium loss, sluggish desolvation kinetics, and dendritic proliferation. Herein, we report a catalyst‐induced bond‐cleavage redirection concept to unlock efficient sacrificial prelithiation, implemented via a dual‐side functionalized separator. On the cathode side, a 5 µm MoC 1‐x /NC‐0.3Co coating redirects Li 2 C 2 O 4 decomposition from high‐barrier Li–O cleavage to preferential C─C bond scission. Theoretical calculations and operando characterizations confirm this mechanistic shift, lowering the delithiation potential to 3.79 V at 60°C with a 99.5% Li + utilization rate. To safeguard the liberated lithium inventory against depletion, the anode side integrates a PSSLi‐PFPE bilayer. This coating accelerates Li + desolvation and drives the in‐situ construction of a LiF‐rich solid electrolyte interphase, enabling Li symmetric cells cycling for over 1700 h (1.0 mAh cm −2, DOD = 80.7%). Bridging fundamental bond kinetics with practical engineering, the assembled 1.0 Ah anode‐free pouch cell (NCM811||MoC 1‐x /NC‐0.3Co‐LCO/PE/PSSLi‐PFPE||Cu) achieves gravimetric and volumetric energy densities of 458.6 Wh kg −1 and 1005.2 Wh L −1, a power output of 989.1 W kg −1, retaining 80.1% capacity after 100 cycles. This non‐invasive separator strategy provides a unified framework connecting bond kinetics to practical cell manufacturing, charting a feasible avenue for high‐energy AFLMBs.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Characterization/modeling"
     ],
     "score": 3
   },
