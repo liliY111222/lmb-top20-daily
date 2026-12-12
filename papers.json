@@ -177,25 +177,6 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7240226927",
-    "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries",
-    "authors": "Chunyu Tian, Xin Peng, Chunyang Li, Leilei Liu, Jiaxi Qin, Yongzheng Fang et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-26",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71892",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Polymer electrolytes are promising for safe lithium metal batteries, yet their ionic transport is fundamentally limited by polymer segmental dynamics, hindering fast charging and long‐term cycling. Here, we report a microphase‐separated quasi‐solid‐state polymer electrolyte that enables rapid and durable Li + transport through localized coordination regulation. Covalently tethered pyrrolidinium ionic liquid moieties promote lithium salt dissociation while suppressing anion migration, whereas in situ generated thioether linkages weaken Li + ‐polymer interactions and enhance chain flexibility. Their synergistic integration creates a dynamic coordination environment that facilitates low‐energy Li + hopping between adjacent coordination sites, substantially reduced ion transport dependence on polymer segmental dynamics. As a result, the optimized electrolyte delivers a room‐temperature ionic conductivity of 1.13 mS cm −1, a high Li + transference number of 0.82, and a low activation energy of 0.17 eV. The accelerated and homogeneous Li + transport promotes stable lithium deposition, enabling lithium metal batteries with 97.9% capacity retention after 2500 cycles at 10C and stable operation for 400 cycles at 5C even at 120°C. More broadly, this work demonstrates a viable pathway to break the conventional trade‐off between polymer processability and ion‐transport kinetics, offering a new paradigm for high‐performance solid‐state lithium metal batteries.",
-    "tags": [
-      "Electrolyte",
-      "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7225987107",
     "title": "Li–B–Mg Composite Foils With a LiB 0.88 Microrod Array Enable Ultrathin Self‐Supporting Lithium Metal Anodes",
     "authors": "Xinghao Zhang, Xiaosong Xiong, Jie Wang, Xinying Wang, Shengyao Luo, Xi Liu et al.",
