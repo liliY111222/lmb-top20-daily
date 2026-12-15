@@ -117,26 +117,6 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7240103588",
-    "title": "Interface Engineering to Unlock Multi‐Electron S n+ /S 2− Redox Reaction and High Lithium Anode Utilization",
-    "authors": "Ni Zhang, Hanpu Liang, Runming Zeng, Yifan Ni, Taiwu Yu, Shan Zhang et al.",
-    "journal": "Advanced Materials",
-    "journal_rank": 10,
-    "issn": "0935-9648",
-    "date": "2026-11-26",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/adma.75827",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "All-solid-state lithium-sulfur batteries (ASSLSBs) offer high theoretical energy density, yet their practical viability is impeded by sluggish cathodic redox kinetics and uncontrolled anodic dendrite growth. Here, we address these challenges by a dual-interface engineering strategy that exploits halogen anion migration to in situ construct phase-separated localized electrochemical microreactors (LEMRs) at both electrodes. At the cathode, an in situ-formed Li6PS5Cl/LiCl/Li2S-LiI internal LEMR activates the S2-/Sn+ (n ≥1) multi-electron redox reaction beyond the conventional S2-/S0 redox reaction while maintaining structural integrity. Concurrently, at the Li anode, an interfacial LiCl/C@LiI/LiCl-LiI anode LEMR confines Li plating/stripping within the LEMR to suppress lithium dendrites. This dual-LEMR architecture enables the optimized cells to deliver a capacity retention of 86.3% after 450 cycles at 3.6 mAh cm-2 and 80% after 70 cycles at a high areal capacity of 7.5 mAh cm-2 under a low N/P ratio of 0.78, and to achieve an ultra-high areal capacity of 32.8 mAh cm-2. This work highlights the potential of anion chemistry as an effective interface engineering strategy to overcome the kinetics and stability limits of all-solid-state lithium batteries, and provides a versatile framework for advancing high-energy ASSLSBs.",
-    "tags": [
-      "Dendrite/interface",
-      "Solid-state LMB",
-      "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7240228897",
     "title": "Dissociation‐Migration Trade‐Off in Gel Polymer Electrolytes Enables Extreme‐Condition Lithium Metal Batteries",
     "authors": "Daiqian Chen, Jie Wang, Ziheng Zhang, Yu Wu, Hesheng Yu, Fuyong Liu et al.",
