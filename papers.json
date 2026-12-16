@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://openalex.org/W7252468849",
+    "title": "Covalently Crosslinked MOF‐Based Polymer Electrolytes via In Situ Polymerization for High‐Performance Lithium Metal Batteries",
+    "authors": "Yi Zhang, Zhenyu Huang, Huiya Cui, Jianlong Cong, Kunchi Xie, Peng Wei et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-15",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71948",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Integrating metal‐organic frameworks (MOFs) into polymer electrolytes holds promise for solid‐state lithium batteries, yet severe filler agglomeration and poor phase compatibility often influence performance. Herein, an interfacial engineering combining physical pre‐anchoring with in situ covalent crosslinking is proposed to construct a highly homogeneous MOF‐based composite polymer electrolyte. Concretely, MOFs are functionalized with vinyl groups to be molecular‐level crosslinkers that undergo covalent copolymerization with fluorinated monomers, establishing an elegantly engineered 3D interpenetrating network. This unique architecture establishes an efficient ion‐sieving environment through synergistic effects of homogeneous polymer‐MOF interfaces and modulated Li + solvation sheaths, yielding a high ion conductivity (0.75 mS cm −1) and elevated Li + transference number (0.68). These merits enable Li||Li symmetric cells to cycle for nearly 4000 h. SPAN||Li and LMFP||Li cells delivered 1000 and 800 cycles, respectively, while being compatible with LMFP systems under high loading (21.9 mg cm −2) and polymer content (50 wt%). Impressively, the assembled LMFP||Li (1.2 Ah) pouch cells exhibited long cycling stability of 150 cycles with the energy density of 354.9 Wh kg −1. Meanwhile, they delivered outstanding abuse tolerance against bending, cutting, and nail penetration. This work provides a novel strategy to improve the stability of functional MOF fillers in solid‐state lithium batteries.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Characterization/modeling"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7248871455",
     "title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries",
     "authors": "Yaejin Kim, Yechan Kim, Bonhyeop Koo, Chang‐Eui Yang, Sewon Eom, Haejin Jo et al.",
