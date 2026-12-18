@@ -197,27 +197,6 @@
     "score": 3
   },
   {
-    "id": "https://openalex.org/W7225184321",
-    "title": "N‐Heterocyclic Molecular Additives Enable Solvation and Interfacial Chemistry Regulation for High‐Stability, High‐Rate, and High‐Capacity Lithium Metal Anodes",
-    "authors": "Fujie Liu, Linglin Xia, Tingting Zhao, Juying Zhou, Jianfang Lu, Cong Liu",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-02",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71794",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Most electrolyte additives enable long‐term Li plating/stripping at <3 mA cm − 2, non‐applicable to practical Li‐metal batteries (LMBs) operating at ≥5 mA cm − 2 and ≥ 5 mAh cm − 2. Here, we report an interaction chemistry that enables simultaneous solvation and interfacial regulation by exploring a novel N‐heterocyclic molecule (i.e., TPTC)—comprising an N‐heterocyclic core and four pyridine units–as an efficient additive for achieving ultra‐stable Li‐metal anodes under practical conditions. Electron‐rich N atoms in TPTC serve as ion‐dipole interaction sites, inducing competitive coordination that weakens Li + solvation and enhances Li + migration in the bulk electrolyte, which homogenizes Li + concentration near the interface, favoring high‐rate Li deposition. TPTC also adsorbs on Li surface to construct a protective layer with a low interfacial de‐solvation barrier, which–together with low‐barrier Li + transport through heterocyclic cavities–facilitates uniform Li deposition. Meanwhile, electron‐deficient C–H sites in pyridine weakly interact with TFSI −, forming an anion‐rich interfacial region that in situ decomposes into an inorganic‐rich interphase, affording high‐flux Li + transport. This synergy allows stable Li plating/stripping at 10 mA cm −2 /10 mAh cm −2 for 3000 h. Paired with a high‐loading LiFePO 4 cathode (∼15 mg cm −2) and thin Li (∼100 µm), the cell maintains 87.8% capacity after 400 cycles.",
-    "tags": [
-      "Li metal anode",
-      "Dendrite/interface",
-      "Electrolyte",
-      "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7224774526",
     "title": "Operando Mapping of Population Phase Separation and Lithium‐Plating Dynamics in Graphite Electrode Using Optical Microscopy and Microstructure Modeling",
     "authors": "Heng Huang, Yang Li, Xuekun Lu, Xinyu Liu, Yang Li, Huanyue Zhang et al.",
