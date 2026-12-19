@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://openalex.org/W7252722061",
+    "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
+    "authors": "Dong Yan, Changjin Li, Lei Zhang, Minkang Jiang, Wei Zou, Liping Wang",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-17",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71996",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "The interfacial instability between carbonate electrolytes and the Li metal anode remains a critical challenge for practical lithium metal batteries (LMBs). This work establishes a general molecular design strategy that leverages 3D non‐planar ionic additives to regulate anode interfacial chemistry. Multi‐scale simulations and electrochemical characterizations jointly demonstrate that such additives operate via a dual mechanism, wherein sterically hindered cations preferentially accumulate in the outer Helmholtz layer to regulate Li + flux, while small‐sized anions penetrate the inner Helmholtz layer to construct an inorganic‐rich solid electrolyte interphase. As a representative example, we develop (fluoromethyl)triphenylphosphonium tetrafluoroborate (FPB), featuring a 3D non‐planar cation (FP +) paired with a small‐sized anion (BF 4 −), which enables spatial division of labor at the anode interface. Consequently, the FPB‐regulated electrolyte enables the Li||Li symmetric cell to cycle for over 1500 h. The Li||NCM811 full cell delivers stable cycling over 400 cycles at 1C (RT) and maintains stable operation for 150 cycles under harsh conditions (cathode loading≈13 mg cm −2, 45 °C). This work not only validates the effectiveness of non‐planar ionic additives in modulating interfacial chemistry, but also establishes a feasible molecular design strategy for next‐generation high‐performance LMBs.",
+    "tags": [
+      "Li metal anode",
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB",
+      "Characterization/modeling"
+    ],
+    "score": 6
+  },
+  {
     "id": "https://openalex.org/W7252468849",
     "title": "Covalently Crosslinked MOF‐Based Polymer Electrolytes via In Situ Polymerization for High‐Performance Lithium Metal Batteries",
     "authors": "Yi Zhang, Zhenyu Huang, Huiya Cui, Jianlong Cong, Kunchi Xie, Peng Wei et al.",
