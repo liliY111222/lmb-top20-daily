@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://openalex.org/W7252859588",
+    "title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries",
+    "authors": "Xuedi Yuan, Mingxin Li, Feiyang Ren, Shuting Xu, Du Yuan, Weiping Li et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-18",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.71825",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Realizing high‐energy lithium metal batteries (LMBs) is severely hindered by the simultaneous challenges of high‐voltage interfacial stability and fast‐charging transport kinetics. Herein, a spatial exclusion strategy is proposed to break this bottleneck by employing sterically hindered, non‐solvating fluorinated ethers to compress the Li + solvation structure. 1,1,2,2‐tetrafluoroethyl‐2,2,3,3‐tetrafluoropropyl ether (TTE) is introduced to substitute ethylene carbonate (EC) in a lithium difluoro(oxalato)borate (LiDFOB)‐containing electrolyte. The strategy constructs a compressed solvation configuration, accompanied by a nearly 26% reduction in the radius of gyration of mesoscale ionic aggregates revealed by SAXS, thereby supporting effective Li + transport under high‐rate conditions. Crucially, this compressed configuration induces an interfacial solvation reconfiguration at the electrode surface, establishing an anion‐enriched interface that promotes interfacial kinetics. Cryo‐HRTEM and theoretical calculations elucidate that this anion‐enriched interface alters LiDFOB decomposition pathways to form LiF‐rich and B‐containing inorganic interphases, which suppress parasitic reactions and dendrite growth. Consequently, the optimized electrolyte enables wide‐temperature operation (−20 to 70°C), fast charging (5 C), and high‐voltage cycling (4.8 V). Our study presents a spatial exclusion strategy for regulating solvation structures and interphase chemistry, offering a facile route to overcoming the trade‐off between high‐voltage and fast‐charging dilemmas in high‐energy LMBs.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7252722061",
     "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
     "authors": "Dong Yan, Changjin Li, Lei Zhang, Minkang Jiang, Wei Zou, Liping Wang",
