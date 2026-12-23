@@ -1,5 +1,43 @@
 [
   {
+    "id": "https://openalex.org/W7253808814",
+    "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+    "authors": "Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao, Nan Zhang, Pei R. Li et al.",
+    "journal": "Nature Materials",
+    "journal_rank": 4,
+    "issn": "1476-1122",
+    "date": "2026-12-21",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1038/s41563-026-02814-0",
+    "cited_by_count": 1,
+    "open_access": false,
+    "abstract": "",
+    "tags": [
+      "Solid-state LMB"
+    ],
+    "score": 3
+  },
+  {
+    "id": "https://openalex.org/W7253822719",
+    "title": "Dynamic Bond Chemistry Regulated Self‐Healing Poly(thiourea) Electrolyte for Solid‐State Lithium‐Metal Batteries",
+    "authors": "Kunchi Xie, Yimu Zhang, Wenjie Lin, Qiang Gao, Jie Zhao, Zhenyu Huang et al.",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-12-20",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.76200",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Solid-state lithium-metal batteries (SSLMBs) hold promise owing to the compatibility of solid-state polymer electrolytes (SHPE) with high-specific-capacity electrode materials. However, their practical deployment is hindered by interfacial damage and ion-transport failure caused by the periodic volume expansion of high-capacity electrodes during (de)lithiation. This study presents a self-healing poly(thiourea)-based SHPE constructed via dynamic bond chemistry regulation. Introducing dynamic covalent bonds (thiourea and disulfide) and non-covalent hydrogen bonds into the molecular backbone achieves efficient, room-temperature self-healing of multiple interfaces and electrolyte recycling. Crosslinking the linear version (L-SHPE) with a multi-amino crosslinker yields a three-dimensional (3D) crosslinked network (C-SHPE). This structure significantly enhances the mechanical stiffness (Young's modulus = 15 GPa). Moreover, the highly polar thiourea bonds enable the C-SHPE to achieve a high ionic conductivity of 0.58 mS cm-1. Consequently, the Li||LiFePO4 cell (LFP, 10 mg cm-2) maintained stable operation for over 1000 cycles. Benefiting from an oxidation onset potential of 4.85 V, Li||LiNi0.8Co0.1Mn0.1O2 (NCM811, 12 mg cm-2) cells cycled at 4.3 and 4.5 V retained 80.7% and 78.6% of their initial capacities after 400 and 300 cycles, respectively. Furthermore, the 1.5 Ah Li||NCM811 pouch cell retained 90.3% capacity after 80 cycles and successfully passed the nail penetration abuse test.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7252859588",
     "title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries",
     "authors": "Xuedi Yuan, Mingxin Li, Feiyang Ren, Shuting Xu, Du Yuan, Weiping Li et al.",
@@ -57,25 +95,6 @@
       "Dendrite/interface",
       "Electrolyte",
       "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7248871455",
-    "title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries",
-    "authors": "Yaejin Kim, Yechan Kim, Bonhyeop Koo, Chang‐Eui Yang, Sewon Eom, Haejin Jo et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-07",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71921",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Practical lithium metal batteries (LMBs) require electrolytes that are safe and stable across wide temperature and voltage ranges. Here, a sulfone‐based crystallinity gap electrolyte (S‐CGE) design is presented to stabilize the liquid phase over an exceptionally broad range from −80 to +160°C. This is achieved by suppressing both solvent‐ and salt‐driven crystallization through balanced Li + coordination by solvents and anions. Via strategic co‐solvent engineering, the optimized S‐CGE (DGAF) delivers a high Li + transference number (0.77) and facilitates the formation of robust LiF‐ and S/N‐rich interphases. Combined with its intrinsic nonflammability and an extended electrochemical window up to 5.4 V vs. Li + /Li, DGAF ensures stable operation under demanding conditions. Consequently, Li||NCM cells (20 µm Li; 3 mAh cm −2 LiNi 0.7 Co 0.1 Mn 0.2 O 2 and LiNi 0.8 Co 0.1 Mn 0.1 O 2) demonstrate favorable electrochemical performance from −40 to +80°C and under high‐voltage conditions, delivering 70.4% of the room temperature capacity at −40°C and retaining 73.3% capacity after 200 cycles at 80°C and 92.5% after 100 cycles at 4.5 V. These results establish the crystallinity gap as a practical electrolyte design principle for reliable, high‐voltage, and all‐climate energy storage systems.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte"
     ],
     "score": 3
   },
