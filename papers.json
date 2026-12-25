@@ -1,5 +1,46 @@
 [
   {
+    "id": "https://openalex.org/W7254172003",
+    "title": "Interfacial Phase Reconstruction by Metal Sulfides Enables Accelerated Ion‐Transfer Kinetics in Low‐Temperature Solid‐State Li Metal Batteries",
+    "authors": "Yuting Zheng, Yuchen Wang, Jian Wang, Jing Zhang, Yongzheng Zhang, Decai Guo et al.",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-12-22",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.76216",
+    "cited_by_count": 0,
+    "open_access": true,
+    "abstract": "Low-temperature solid-state lithium metal batteries (LT-SSLMBs) suffer from sluggish ion-transfer kinetics across incompatible electrolyte/electrode interphase and within the bulk electrolyte, leading to poor rate capability and performance. In this study, an interfacial phase reconstruction using metal disulfides is proposed to bridge rapid ion-transfer kinetics for ultralow-temperature solid-state electrolyte (SSE) down to -40°C. Specifically, the interfacial lithiated LixWS2 between Li metal and SSE stands out superior Li+ transport feature from different kinds of metal disulfide catalysts, as confirmed by theoretical simulations and experimental measurements. This optimized SSE exhibits a high ionic conductivity of 1.48 × 10-3 S cm-1 and a high Li+ transference number up to 0.66 due to constrained anion mobility. At -20°C, symmetric cells operate stably over 400 h with a low overpotential of 45 mV at 0.2 mA cm-2. Impressively, the Li/LiNi0.8Co0.1Mn0.1O2 cells with this SSE retain 77% of their capacity from room temperature to -40°C, highlighting the potential of interface reconstruction for fast ion transfer in LT-SSLMBs.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB",
+      "Characterization/modeling"
+    ],
+    "score": 6
+  },
+  {
+    "id": "https://openalex.org/W7254196682",
+    "title": "Dual‐Interface Stabilization by Molecular‐Clamp Crosslinker Empowering Poly‐DOL Electrolyte for High‐Voltage Quasi‐Solid‐State Lithium Metal Batteries",
+    "authors": "彭易坡, Xuanyi Zhou, Yongle Zhu, Shuhao Zou, Conghui Zhang, Kai Wang et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-22",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.72010",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "In situ polymerized poly(1,3‐dioxolane) (PDOL)‐based electrolytes have attracted considerable attention for quasi‐solid‐state lithium metal batteries due to their enhanced ionic conductivity and excellent interfacial contact. However, the practical application of this electrolyte is limited by interfacial reactivity, lithium dendrite growth, and stability. To address these issues, this work proposes a novel in situ polymerized ester‐based crosslinked polyether electrolyte (DGEDC‐PDOL). The addition of cross‐linking agent makes the linear chain‐like PDOL into a 3D network electrolyte, and its unique clamp‐like ester functional group modulates the local ionic coordination and association environment, favoring a higher Li + transference number and more uniform lithium deposition to form a stable SEI. At the same time, DGEDC‐PDOL also shows excellent performance at high voltage, achieving compatibility with a variety of high‐voltage cathode materials. This dual‐interface regulation strategy enables long‐term stable Li + plating/stripping for over 2000 h, and the Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cell utilizing DGEDC‐PDOL achieves 92% capacity retention after 300 cycles at 0.5 C and 81% after 600 cycles at 1 C at cut‐off voltage of 4.5 V. Stable cycling with LCO at elevated voltages is also demonstrated. This work provides a new strategy for designing electrolytes that can operate stably at high voltages over long‐term cycling.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte",
+      "Characterization/modeling"
+    ],
+    "score": 6
+  },
+  {
     "id": "https://openalex.org/W7253808814",
     "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
     "authors": "Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao, Nan Zhang, Pei R. Li et al.",
@@ -34,67 +75,6 @@
       "Dendrite/interface",
       "Electrolyte",
       "Solid-state LMB"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7252859588",
-    "title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries",
-    "authors": "Xuedi Yuan, Mingxin Li, Feiyang Ren, Shuting Xu, Du Yuan, Weiping Li et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-18",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71825",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Realizing high‐energy lithium metal batteries (LMBs) is severely hindered by the simultaneous challenges of high‐voltage interfacial stability and fast‐charging transport kinetics. Herein, a spatial exclusion strategy is proposed to break this bottleneck by employing sterically hindered, non‐solvating fluorinated ethers to compress the Li + solvation structure. 1,1,2,2‐tetrafluoroethyl‐2,2,3,3‐tetrafluoropropyl ether (TTE) is introduced to substitute ethylene carbonate (EC) in a lithium difluoro(oxalato)borate (LiDFOB)‐containing electrolyte. The strategy constructs a compressed solvation configuration, accompanied by a nearly 26% reduction in the radius of gyration of mesoscale ionic aggregates revealed by SAXS, thereby supporting effective Li + transport under high‐rate conditions. Crucially, this compressed configuration induces an interfacial solvation reconfiguration at the electrode surface, establishing an anion‐enriched interface that promotes interfacial kinetics. Cryo‐HRTEM and theoretical calculations elucidate that this anion‐enriched interface alters LiDFOB decomposition pathways to form LiF‐rich and B‐containing inorganic interphases, which suppress parasitic reactions and dendrite growth. Consequently, the optimized electrolyte enables wide‐temperature operation (−20 to 70°C), fast charging (5 C), and high‐voltage cycling (4.8 V). Our study presents a spatial exclusion strategy for regulating solvation structures and interphase chemistry, offering a facile route to overcoming the trade‐off between high‐voltage and fast‐charging dilemmas in high‐energy LMBs.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7252722061",
-    "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
-    "authors": "Dong Yan, Changjin Li, Lei Zhang, Minkang Jiang, Wei Zou, Liping Wang",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-17",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71996",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "The interfacial instability between carbonate electrolytes and the Li metal anode remains a critical challenge for practical lithium metal batteries (LMBs). This work establishes a general molecular design strategy that leverages 3D non‐planar ionic additives to regulate anode interfacial chemistry. Multi‐scale simulations and electrochemical characterizations jointly demonstrate that such additives operate via a dual mechanism, wherein sterically hindered cations preferentially accumulate in the outer Helmholtz layer to regulate Li + flux, while small‐sized anions penetrate the inner Helmholtz layer to construct an inorganic‐rich solid electrolyte interphase. As a representative example, we develop (fluoromethyl)triphenylphosphonium tetrafluoroborate (FPB), featuring a 3D non‐planar cation (FP +) paired with a small‐sized anion (BF 4 −), which enables spatial division of labor at the anode interface. Consequently, the FPB‐regulated electrolyte enables the Li||Li symmetric cell to cycle for over 1500 h. The Li||NCM811 full cell delivers stable cycling over 400 cycles at 1C (RT) and maintains stable operation for 150 cycles under harsh conditions (cathode loading≈13 mg cm −2, 45 °C). This work not only validates the effectiveness of non‐planar ionic additives in modulating interfacial chemistry, but also establishes a feasible molecular design strategy for next‐generation high‐performance LMBs.",
-    "tags": [
-      "Li metal anode",
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Characterization/modeling"
-    ],
-    "score": 6
-  },
-  {
-    "id": "https://openalex.org/W7252468849",
-    "title": "Covalently Crosslinked MOF‐Based Polymer Electrolytes via In Situ Polymerization for High‐Performance Lithium Metal Batteries",
-    "authors": "Yi Zhang, Zhenyu Huang, Huiya Cui, Jianlong Cong, Kunchi Xie, Peng Wei et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-15",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71948",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Integrating metal‐organic frameworks (MOFs) into polymer electrolytes holds promise for solid‐state lithium batteries, yet severe filler agglomeration and poor phase compatibility often influence performance. Herein, an interfacial engineering combining physical pre‐anchoring with in situ covalent crosslinking is proposed to construct a highly homogeneous MOF‐based composite polymer electrolyte. Concretely, MOFs are functionalized with vinyl groups to be molecular‐level crosslinkers that undergo covalent copolymerization with fluorinated monomers, establishing an elegantly engineered 3D interpenetrating network. This unique architecture establishes an efficient ion‐sieving environment through synergistic effects of homogeneous polymer‐MOF interfaces and modulated Li + solvation sheaths, yielding a high ion conductivity (0.75 mS cm −1) and elevated Li + transference number (0.68). These merits enable Li||Li symmetric cells to cycle for nearly 4000 h. SPAN||Li and LMFP||Li cells delivered 1000 and 800 cycles, respectively, while being compatible with LMFP systems under high loading (21.9 mg cm −2) and polymer content (50 wt%). Impressively, the assembled LMFP||Li (1.2 Ah) pouch cells exhibited long cycling stability of 150 cycles with the energy density of 354.9 Wh kg −1. Meanwhile, they delivered outstanding abuse tolerance against bending, cutting, and nail penetration. This work provides a novel strategy to improve the stability of functional MOF fillers in solid‐state lithium batteries.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Characterization/modeling"
     ],
     "score": 3
   },
@@ -139,22 +119,6 @@
     "score": 6
   },
   {
-    "id": "https://openalex.org/W7242568155",
-    "title": "Unraveling the Performance Boundaries of TiNb 2 O 7 in Lithium Batteries for Drone Applications",
-    "authors": "Xuhao Wang, Yan Chai, 蒋杭斌, Jihui Lang, Zhenyao Wei, Man Wang et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-04",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71900",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Unmanned aircraft systems (UAS) for aerial photography, inspection, and agricultural applications require high power for vertical maneuvers, long cycle life, and fast charging capability. TiNb 2 O 7 (TNO) has emerged as a promising electrode material with exceptional fast‐charging capability and cycling stability, yet its performance boundaries under realistic drone conditions remain unexplored. Here we systematically compare TNO‐based lithium metal batteries (LMBs) and lithium‐ion batteries (LIBs) under practical drone mission profiles. Both configurations deliver comparable stack‐level energy density, with power density determined by the maximum sustainable rate. Critically, the performance of high‐loading TNO in full‐cells is largely dictated by the counter electrode. The TNO‐based LMB suffers from limited fast‐charging and rapid fade (80–600 drone cycles even at 0.2 C) due to Li anode instability. The TNO‐based LIB paired with high‐nickel cathodes achieves 400–800 drone cycles under 1 C charging but remains constrained by cathode degradation. In stark contrast, the TNO||LFP LIB delivers ultra‐long operational life of 18 900 cycles at extreme fast charge/discharge of 6 C and 3000 drone cycles. Pouch cell validation confirms its practical feasibility, positioning it as the most balanced and reliable configuration for current UAS applications and providing a reference for developing future batteries tailored to UAS.",
-    "tags": [],
-    "score": 3
-  },
-  {
     "id": "https://openalex.org/W7242106153",
     "title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
     "authors": "Zhenqi Song, Xin Pu Shen, Yanjiao Ma, Ke Wang, Chiyu Zhang, Aina Zhang et al.",
@@ -174,148 +138,5 @@
       "Solid-state LMB"
     ],
     "score": 6
-  },
-  {
-    "id": "https://openalex.org/W7241662462",
-    "title": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements",
-    "authors": "Yuhao Wang, Yang Shao‐Horn, Ju Li, Weiran Zhang",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-29",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71878",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Solid‐state batteries offer enhanced safety and higher energy density. Despite remarkable advances in solid electrolytes, with ionic conductivities approaching those of liquid, their practical implementation remains hindered by interfacial instability, lithium penetration, mechanical degradation, and limited manufacturability. Unlike liquid systems, solid electrochemical materials contain numerous internal interfaces and structural heterogeneities. Among these, grain and particle boundaries are particularly influential. Rather than simple geometric discontinuities, these boundaries can evolve through kinetically controlled segregation, interfacial reactions, deformation, cracking, and phase growth into variable‐thickness boundary interphases (BIs). Many interfacial phenomena can therefore be reinterpreted as BIs. For example, cracking, lithium dendrites, and side reaction products can be understood as void/vapor, metal, and reaction‐product BIs, respectively. Consequently, BIs govern localized ion transport, electrochemical reactions, stress evolution, and battery degradation. While most naturally formed BIs impede ion transport and promote degradation, deliberately engineered BIs can instead enable rapid ion transport together with electrochemical and mechanical stabilization. In this review, we establish BI as a unified framework for understanding and engineering diverse interfaces in solid‐state batteries. By viewing BIs as dynamic interphases rather than passive structural features, this review provides a perspective for understanding and regulating localized processes that govern battery performance, reliability, and scalability.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7240228897",
-    "title": "Dissociation‐Migration Trade‐Off in Gel Polymer Electrolytes Enables Extreme‐Condition Lithium Metal Batteries",
-    "authors": "Daiqian Chen, Jie Wang, Ziheng Zhang, Yu Wu, Hesheng Yu, Fuyong Liu et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-26",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71897",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Gel polymer electrolytes (GPEs) are promising for lithium metal batteries (LMBs) under extreme conditions due to their relatively high ionic conductivity, enhanced safety, and intimate electrode contact. Despite these advantages, how polymer chemistry governs Li + transport and interfacial reactions remains poorly understood. Here, we establish a dissociation‐migration trade‐off principle using GPEs incorporating polymer motifs with distinct Li + affinities, revealing that intermediate polymer–Li + interactions balance carrier generation with Li + migration. The optimized GPE achieves an ionic conductivity of 4.78 mS cm −1 and a Li + transference number of 0.88 at 30°C, while suppressing excessive electrolyte decomposition and promoting stable electrode–electrolyte interphases with reduced organic accumulation and more uniform depth distributions of inorganic components. Consequently, Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 cells operate across extreme conditions including −40–80°C, 4.6 V, and 4 C, retaining 80.8% capacity after 1100 cycles at −20°C. Furthermore, a 1 Ah pouch cell delivers 342.7 Wh kg −1 and retains 80.3% capacity after 200 cycles. This work provides a molecular framework for the rational design of GPEs that integrate efficient ion transport with interfacial stability.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Safety"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7225987107",
-    "title": "Li–B–Mg Composite Foils With a LiB 0.88 Microrod Array Enable Ultrathin Self‐Supporting Lithium Metal Anodes",
-    "authors": "Xinghao Zhang, Xiaosong Xiong, Jie Wang, Xinying Wang, Shengyao Luo, Xi Liu et al.",
-    "journal": "Advanced Materials",
-    "journal_rank": 10,
-    "issn": "0935-9648",
-    "date": "2026-11-13",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/adma.75747",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Ultrathin self-supporting lithium foils (USSLFs, ≤50 µm) are highly desirable for high-energy-density batteries, as eliminating current collectors enhances energy density and reduces material costs. However, the intrinsic mechanical vulnerability of metallic Li remains a critical barrier to both the fabrication and long-term cycling of USSLFs. Herein, we develop a Li-rich Li-B-Mg composite foil (LBM) through sequential melt alloying followed by post-solidification thermomechanical processing, yielding a dense and interconnected LiB0.88 microrod array with LiMg and MgB2 lithiophilic phases within the Li-rich matrix. This architecture enables large-area (>170 cm2) self-supporting foils down to 15 µm while preserving a high Li content. During cycling, the microrod array redistributes local stress and restrains deformation, preserving the internal architecture and accessibility of lithiophilic sites. These sites, in turn, favor Li accommodation within the electrode interior, suppressing surface Li accumulation and alleviating local stress concentration. This self-sustained coupling between stress regulation and lithiophilic guidance supports stable cycling for over 5000 h in symmetric cells using 50 µm LBM foils with about 10% thickness expansion, while 15 µm foils cycle for over 500 h at a depth of discharge of about 37.4%. This work advances the design of practical USSLFs for high-energy lithium metal batteries.",
-    "tags": [
-      "Li metal anode"
-    ],
-    "score": 6
-  },
-  {
-    "id": "https://openalex.org/W7225452314",
-    "title": "Ultra‐High Ionic Conductivity Sulfide‐Based Composite Membranes Paired With Stable Interfacial Layer Enables High‐Energy‐Density All‐Solid‐State Batteries",
-    "authors": "Yang Li, Jiachen Hu, Huan Li, Xu Zhao, Peng Lei, Xiaoxue Zhao et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-07",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71813",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Intrinsic properties of sulfide solid‐state electrolytes (SEs) are crucial for achieving all‐solid‐state batteries (ASSBs) with high safety and high energy density, yet it is challenging to fabricate high‐performance sulfide SE films in a scalable approach. Furthermore, the inevitable side reactions between sulfide SE and lithium metal anodes exacerbate interfacial incompatibility, causing degradation in the cyclic stability. Here, a high‐performance sulfide SE (Li 5.4 PS 4.4 Cl 0.8 Br 0.8) was selected as the base phase to compensate for the loss of electrochemical performance during the dry film‐forming process. It was then combined with Polytetrafluoroethylene binder to prepare a high‐ionic‐conductivity composite membrane (HICCM). To mitigate side reactions between HICCM and the anode, a LiF‐rich interfacial layer forms in situ on the lithium metal surface, and the assembled symmetric cell achieves a high critical current density of 1.3 mA cm −2 and stable cycling for 2000 h (0.2 mA cm −2). For electrochemical performance, HICCM exhibits fast ion transport kinetics and electrical insulation, allowing the ASSB configured as FeS 2 //HICCM//LiF‐Li to achieve an energy density of 416.5 Wh kg −1 at a high loading of 3.4 mAh cm −2. This work demonstrates that by combining HICCM with a stable interface design, ASSBs can achieve longevity and high cell‐level energy density.",
-    "tags": [
-      "Li metal anode",
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7224774526",
-    "title": "Operando Mapping of Population Phase Separation and Lithium‐Plating Dynamics in Graphite Electrode Using Optical Microscopy and Microstructure Modeling",
-    "authors": "Heng Huang, Yang Li, Xuekun Lu, Xinyu Liu, Yang Li, Huanyue Zhang et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-10-29",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71762",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "The fast‐charging capability of phase‐separating graphite electrodes is largely constrained by heterogeneous reaction kinetics and sluggish mass transport at both the particle and electrode scales, which increase the risk of parasitic lithium plating and associated safety concerns. A deeper mechanistic understanding of the interplay among phase‐separation dynamics, electrode microstructure, and lithium‐plating propensity is therefore essential for guiding the rational design of advanced electrode architectures and fast‐charging protocols. Here, we combine operando optical microscopy with three‐dimensional microstructure‐resolved phase‐field modeling to resolve the interplay between phase separation and lithium plating. Microscopy captures stages evolution, phase mode transitions and structural dynamics across the particle population and at the single‐particle level, which is driven by the slow interfacial reactions. Non‐equilibrium phase‐field simulations elucidate the kinetic control mechanisms governing phase transitions as the current varies. Importantly, a new mechanism of lithium plating associated with interfacial ohmic resistance is identified. Based on these insights, we evaluate particle‐size‐distribution design and use thermal activation as a mechanistic probe to resolve how temperature alters phase‐separation pathways and lithium‐plating behavior. These results may serve as a foundation for improving the physical understanding and driving optimization of fast charging protocols for lithium‐ion batteries.",
-    "tags": [
-      "Plating/stripping",
-      "Safety",
-      "Characterization/modeling"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7224100176",
-    "title": "Mechanically‐Driven Reconstruction of Lithium Metal for Stable All‐Solid‐State Batteries",
-    "authors": "Yujian Sun, Hugo Celio, Arumugam Manthiram",
-    "journal": "Advanced Materials",
-    "journal_rank": 10,
-    "issn": "0935-9648",
-    "date": "2026-10-27",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/adma.75548",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Dendrite growth at lithium-metal anode remains a critical bottleneck in sulfide-based all-solid-state batteries (ASSBs). Current approaches often rely on alloy anodes that compromise energy density or artificial interlayers, introducing additional processing complexity. Herein, we show that accumulated deformation imposed by repeated folding and rolling mechanically reconstructs commercial Li from surface to bulk, replacing a rough carbonate-rich surface and mixed texture with a refined oxide-passivated surface and a strongly Li(200)-preferred texture. At low and medium folding degrees, surface refinement and renewal of the native passivation layer improve solid-solid contact and interfacial Li-ion transport, but remain insufficient to prevent short circuiting, whereas high-degree reconstruction drives texture homogenization, reduces spatial variations in local interfacial response, and synchronizes Li recession and advancement across the rigid Li | solid-state electrolyte interface. The synchronous interface motion suppresses differential recession and void formation during stripping, while mitigating dendritic Li growth during plating. As a result, Li | LPSCl1.5 | NMC811 full cells achieve 79.3% capacity retention after 1000 cycles at C/2 rate, support 7.4 mA h cm-2 operation with 0.05% decay per cycle, and cycle stably below 0.5 MPa. These findings establish mechanical reconstruction as a direct materials-level strategy for stabilizing Li metal in sulfide-based ASSBs.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7214519475",
-    "title": "“Lithium‐Free” Anode Solid‐State Batteries Enabled by 3D Structured Miec Garnet",
-    "authors": "G. V. Alexander, Aoife Zuercher, Jay Yvonne Easter, Christopher Tang, William Schubert, Jack E. Gritton et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-09-27",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71648",
-    "cited_by_count": 0,
-    "open_access": true,
-    "abstract": "Inhomogeneous lithium nucleation at the current collector‐solid electrolyte interface leads to unstable lithium growth and poor reversibility in “lithium‐free” solid‐state batteries. Here we show that stable lithium formation occurs within a mixed ionic and electronic conducting (MIEC) garnet scaffold. The intrinsic electronic conductivity of the porous framework enables lithium to nucleate uniformly along internal pore surfaces, rapidly forming a conformal lithium coating, thus establishing electronic connectivity at very low lithium volume fraction. This uniform lithium formation dramatically lowers anode impedance, enabling reversible lithium plating and stripping with Coulombic efficiencies of a previously unheard‐of 99.95%. When paired with NMC811 cathodes, bilayer (MIEC(P)‐LLZ(D)) “lithium‐free” full cells exhibit stable, highly reversible cycling at practical current densities, all at room temperature with no applied pressure. The interplay between lithium volume fraction and impedance is quantitatively modeled, transforming the understanding of lithium nucleation in a “lithium‐free” cell from an empirical interface problem to a percolation‐governed transport process, guiding the design of electronically percolating scaffolds for next‐generation solid‐state batteries.",
-    "tags": [
-      "Plating/stripping",
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB"
-    ],
-    "score": 3
   }
 ]
