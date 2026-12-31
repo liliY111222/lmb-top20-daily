@@ -1,5 +1,66 @@
 [
   {
+    "id": "https://openalex.org/W7255047676",
+    "title": "Dendrite‐Free Lithium Deposition Enabled by Intelligent Gel Interphase",
+    "authors": "Wangming Tang, Teng Zhao, Ke Wang, Ruixin Lv, Tianyang Yu, Chenxi Jiang et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-28",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.72028",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Lithium metal anodes suffer from uncontrolled dendrite growth and persistent interfacial side reactions, while constructing artificial solid electrolyte interphases that simultaneously combine mechanical robustness with dynamic interfacial adaptability remains challenging. Herein, we develop a solvophobic‐association‐enabled intelligent gel interphase (PAHF) for regulating lithium deposition. The PAHF interphase is constructed in situ on lithium metal through the thermal copolymerization of acrylamide and hexafluorobutyl methacrylate. The intelligent interfacial behavior originates from reversible solvophobic associations among fluorinated side chains, which dynamically reorganize under interfacial deformation and enable structural recovery, thereby integrating mechanical reinforcement with adaptive self‐healing. Meanwhile, the polar gel network facilitates Li + transport and homogenizes interfacial ion flux, while the LiF‐rich interphase formed during cycling further stabilizes the lithium interface and promotes uniform lithium deposition. As a result, PAHF‐protected Li||Li symmetric cells achieve stable cycling for over 2000 h at 1 mA cm −2 and 800 h at 8 mA cm −2. LiFePO 4 full cells also exhibit enhanced cycling stability and rate capability. This work establishes solvophobic association engineering as a molecular strategy for constructing intelligent gel interphases toward dendrite‐free lithium deposition and stable lithium metal batteries.",
+    "tags": [
+      "Li metal anode",
+      "Dendrite/interface",
+      "Electrolyte",
+      "Solid-state LMB",
+      "Characterization/modeling"
+    ],
+    "score": 6
+  },
+  {
+    "id": "https://openalex.org/W7255059043",
+    "title": "Co‐Regulating Solvation Chemistry and Anion Reactivity in Ether‐based Electrolytes Toward Durable High‐Voltage Li Metal Batteries",
+    "authors": "Yun Shen, Jinhua Shi, Xi Wang, Qingfeng Liu, Changjiang Li, Fanbin Hu et al.",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-28",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.72025",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Ether‐based electrolytes exhibit superior compatibility with lithium metal anodes (LMA) compared to carbonate‐based electrolytes. Nevertheless, their inferior oxidative stability triggers degradation of the electrode‐electrolyte interface (EEI), which causes rapid decay in battery performance. Weakly solvating ether‐based electrolytes are capable of constructing stable inorganic‐rich interfaces, yet their low ionic conductivity and insufficient oxidative stability restrict practical applications in high‐voltage lithium (Li) metal batteries (LMBs). Here, a novel diethylene glycol dibutyl ether (DEDB)‐based hybrid electrolyte with spatial‐functional differentiation of dual anions is developed. Incorporating LiBF 4 /LiPF 6 dual salts with coordination discrepancy toward Li + can induce the generation of solvation clusters rich in BF 4 − anions, while maintaining favorable ionic transport properties through LiPF 6 dissociation. Mechanistic studies reveal that such a spatially differentiated dual‐anion solvation sheath improves the Li plating/stripping kinetics and induces the generation of a fluoride‐ and borate‐rich inorganic interface. Consequently, the designed electrolyte achieves oxidative stability up to 4.8 V. The assembled Li||NCM811 (NCM811) cells deliver ∼80% capacity retention after 400 and 200 cycles with cut‐off voltages of 4.5 and 4.6 V. Even under limited Li and lean electrolyte conditions (N/P = 0.86, electrolyte: 1.5 g Ah −1), the 1.5 Ah Li||NCM811 pouch cell also exhibits excellent cycle life.",
+    "tags": [
+      "Li metal anode",
+      "Dendrite/interface",
+      "Electrolyte"
+    ],
+    "score": 6
+  },
+  {
+    "id": "https://openalex.org/W7255033427",
+    "title": "An Ultrathin Self‐Assembled Silver Interlayer for Inorganic‐Rich Interphase in Anode‐Free Lithium Metal Batteries",
+    "authors": "Doyeon Lee, Wooyeon Kim, Kiwon Choi, Bonkee Koo, Min Jae Ko",
+    "journal": "Advanced Energy Materials",
+    "journal_rank": 12,
+    "issn": "1614-6832",
+    "date": "2026-12-28",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/aenm.72014",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "In anode‐free lithium‐metal batteries (AFLMBs), copper (Cu) current collectors induce non‐uniform lithium (Li) deposition due to their inherent lithiophobicity, which accelerates dendritic growth and continuous solid–electrolyte interphase (SEI) formation. Although various coating strategies have been explored to mitigate these issues, they overlook that thick layers can undermine the volumetric energy density advantage of AFLMBs. Herein, we report an ultrathin (∼9 nm) interlayer prepared by self‐assembly of 2,3,5,6‐tetrafluoro‐4‐mercaptobenzoic acid (FMBA)‐capped silver nanoparticles (Ag‐FMBA) onto a Cu substrate. The FMBA ligands provide functional groups that anchor to both Ag and Cu surfaces, forming a robust interlayer that simultaneously addresses Li nucleation and inorganic‐rich SEI regulation. Specifically, Ag provides nucleation seeds by lowering the nucleation energy barrier through a Li–Ag alloying reaction, while the fluorinated ligands promote LiF‐dominant SEI formation, enabling homogeneous Li‐ion flux. These synergistic effects facilitate orderly Li‐ion flux at the interface, resulting in lateral and dense Li deposition. In anode‐free LiFePO 4 full cells under high cathode loading at 2 mAh cm −2, this interlayer delivers a volumetric energy density of 610 Wh L −1 with enhanced cycling stability. This simple self‐assembly approach offers a scalable route toward the fabrication and realization of high‐energy‐density AFLMBs.",
+    "tags": [
+      "Dendrite/interface",
+      "Electrolyte"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7254293346",
     "title": "In Situ Generated Li 3 N Interlayer in Lithiophilic Porous Carbon Nanofiber Host Enables Ultra‐Stable Lithium Metal Anodes",
     "authors": "Kaige Zhu, Shichao Zhang, Jiang Zhu, Chao Jin, Dezhi Yan, Haoxuan Huang et al.",
@@ -30,7 +91,7 @@
     "date": "2026-12-23",
     "year": 2026,
     "doi_url": "https://doi.org/10.1002/adma.76250",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "open_access": false,
     "abstract": "Covalent organic framework (COF)-based gel polymer electrolytes (GPEs) exhibit significant advantages in enhancing the safety of quasi-solid-state lithium metal batteries (QSSLMBs) paired with high-voltage cathodes, such as LiNi0.90Co0.05Mn0.05O2 (NCM90). Nevertheless, the transition metal ions (Ni2+) leached from NCM90 cathodes can induce the decomposition of residual solvents to form thick and organic-rich electrode-electrolyte interphases (EEIs), thus deteriorating the electrochemical performance of Li||NCM90 cells. Herein, fluorine-functionalized COF (PyCOF-F)-based GPEs are synthesized to regulate interfacial stability and promote Li+ transport. The fluorine groups can effectively immobilize Ni2+ via strong interactions and suppress the decomposition of residual solvents to form thin and dense EEIs. Furthermore, the fluorine groups exhibit favorable affinity toward Li+, which facilitates the construction of rapid Li+ transport channels, resulting in an excellent Li+ transference number (0.82) and a high ionic conductivity (9.5 × 10-4 S cm-1). Therefore, an ultralong cycling lifetime (3000 h) is achieved in Li|PyCOF-F|Li cells, and the high-voltage Li|PyCOF-F|NCM90 cells exhibit an impressive capacity retention (86%) after 200 cycles at 4.6 V. Importantly, Li|PyCOF-F|NCM90 cells can still cycle stably for 200 cycles even at a relatively low temperature of -10°C. This work presents a novel strategy for enhancing interfacial stability and Li+ transport kinetics in QSSLMBs.",
     "tags": [
@@ -297,28 +358,6 @@
       "Solid-state LMB"
     ],
     "score": 9
-  },
-  {
-    "id": "https://openalex.org/W7225452314",
-    "title": "Ultra‐High Ionic Conductivity Sulfide‐Based Composite Membranes Paired With Stable Interfacial Layer Enables High‐Energy‐Density All‐Solid‐State Batteries",
-    "authors": "Yang Li, Jiachen Hu, Huan Li, Xu Zhao, Peng Lei, Xiaoxue Zhao et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-11-07",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71813",
-    "cited_by_count": 1,
-    "open_access": true,
-    "abstract": "Intrinsic properties of sulfide solid‐state electrolytes (SEs) are crucial for achieving all‐solid‐state batteries (ASSBs) with high safety and high energy density, yet it is challenging to fabricate high‐performance sulfide SE films in a scalable approach. Furthermore, the inevitable side reactions between sulfide SE and lithium metal anodes exacerbate interfacial incompatibility, causing degradation in the cyclic stability. Here, a high‐performance sulfide SE (Li 5.4 PS 4.4 Cl 0.8 Br 0.8) was selected as the base phase to compensate for the loss of electrochemical performance during the dry film‐forming process. It was then combined with Polytetrafluoroethylene binder to prepare a high‐ionic‐conductivity composite membrane (HICCM). To mitigate side reactions between HICCM and the anode, a LiF‐rich interfacial layer forms in situ on the lithium metal surface, and the assembled symmetric cell achieves a high critical current density of 1.3 mA cm −2 and stable cycling for 2000 h (0.2 mA cm −2). For electrochemical performance, HICCM exhibits fast ion transport kinetics and electrical insulation, allowing the ASSB configured as FeS 2 //HICCM//LiF‐Li to achieve an energy density of 416.5 Wh kg −1 at a high loading of 3.4 mAh cm −2. This work demonstrates that by combining HICCM with a stable interface design, ASSBs can achieve longevity and high cell‐level energy density.",
-    "tags": [
-      "Li metal anode",
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Safety"
-    ],
-    "score": 3
   },
   {
     "id": "https://openalex.org/W7224774526",
