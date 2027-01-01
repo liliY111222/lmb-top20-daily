@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://openalex.org/W7255196368",
+    "title": "Biomass‐Assisted Fabrication of Fungi‐Derived 1D Ion Conductors Toward Highly Stable Solid‐State Lithium Batteries",
+    "authors": "Dongdong Li, Rui Hou, Lina Song, Yue Wang, Ji‐Jing Xu, Wei Han",
+    "journal": "Advanced Materials",
+    "journal_rank": 10,
+    "issn": "0935-9648",
+    "date": "2026-12-29",
+    "year": 2026,
+    "doi_url": "https://doi.org/10.1002/adma.76294",
+    "cited_by_count": 0,
+    "open_access": false,
+    "abstract": "Solid-state lithium metal batteries (LMBs) have yet to achieve practical commercialization, primarily hindered by the low ionic conductivity, inferior interfacial compatibility, and high cost of conventional solid electrolytes. To address these bottlenecks, we draw inspiration from the metal-ion transport behavior in biological cells and fabricate a low-cost fungus-based biomass ionic conductor by exploiting the natural hierarchical structure of Aspergillus niger mycelium, with a bulk raw material cost of only one-quarter that of conventional polyethylene oxide. The high-aspect-ratio 1D fungal hyphae establish continuous oriented Li+ transport pathways, while the chitin-glucan hierarchical cell wall provides ion transport sites and mechanical stability. Cu2+ introduced via intrinsic biosorption forms metal crosslinking sites to tune the local charge environment. Surface polar groups promote lithium salt dissociation, and Lewis-acidic Cu2+ weakens Li+-anion interactions to avoid excessive Li+ trapping. This synergistic regulation enables an ionic conductivity of 1.75 × 10-3 S cm-1 at 25°C. The assembled LMBs maintain 83.0% of their initial capacity after 1500 cycles at 5 C, and the conductor also acts as an adsorption scaffold for LiFePO4 to fabricate free-standing thick solid-state cathodes for high-energy-density batteries. This work provides a green and scalable strategy toward high-safety, high-energy-density LMBs.",
+    "tags": [
+      "Electrolyte",
+      "Solid-state LMB",
+      "Safety"
+    ],
+    "score": 3
+  },
+  {
     "id": "https://openalex.org/W7255047676",
     "title": "Dendrite‐Free Lithium Deposition Enabled by Intelligent Gel Interphase",
     "authors": "Wangming Tang, Teng Zhao, Ke Wang, Ruixin Lv, Tianyang Yu, Chenxi Jiang et al.",
@@ -178,67 +198,6 @@
       "Dendrite/interface",
       "Electrolyte",
       "Solid-state LMB"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7252859588",
-    "title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries",
-    "authors": "Xuedi Yuan, Mingxin Li, Feiyang Ren, Shuting Xu, Du Yuan, Weiping Li et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-18",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71825",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Realizing high‐energy lithium metal batteries (LMBs) is severely hindered by the simultaneous challenges of high‐voltage interfacial stability and fast‐charging transport kinetics. Herein, a spatial exclusion strategy is proposed to break this bottleneck by employing sterically hindered, non‐solvating fluorinated ethers to compress the Li + solvation structure. 1,1,2,2‐tetrafluoroethyl‐2,2,3,3‐tetrafluoropropyl ether (TTE) is introduced to substitute ethylene carbonate (EC) in a lithium difluoro(oxalato)borate (LiDFOB)‐containing electrolyte. The strategy constructs a compressed solvation configuration, accompanied by a nearly 26% reduction in the radius of gyration of mesoscale ionic aggregates revealed by SAXS, thereby supporting effective Li + transport under high‐rate conditions. Crucially, this compressed configuration induces an interfacial solvation reconfiguration at the electrode surface, establishing an anion‐enriched interface that promotes interfacial kinetics. Cryo‐HRTEM and theoretical calculations elucidate that this anion‐enriched interface alters LiDFOB decomposition pathways to form LiF‐rich and B‐containing inorganic interphases, which suppress parasitic reactions and dendrite growth. Consequently, the optimized electrolyte enables wide‐temperature operation (−20 to 70°C), fast charging (5 C), and high‐voltage cycling (4.8 V). Our study presents a spatial exclusion strategy for regulating solvation structures and interphase chemistry, offering a facile route to overcoming the trade‐off between high‐voltage and fast‐charging dilemmas in high‐energy LMBs.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte"
-    ],
-    "score": 3
-  },
-  {
-    "id": "https://openalex.org/W7252722061",
-    "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
-    "authors": "Dong Yan, Changjin Li, Lei Zhang, Minkang Jiang, Wei Zou, Liping Wang",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-17",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71996",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "The interfacial instability between carbonate electrolytes and the Li metal anode remains a critical challenge for practical lithium metal batteries (LMBs). This work establishes a general molecular design strategy that leverages 3D non‐planar ionic additives to regulate anode interfacial chemistry. Multi‐scale simulations and electrochemical characterizations jointly demonstrate that such additives operate via a dual mechanism, wherein sterically hindered cations preferentially accumulate in the outer Helmholtz layer to regulate Li + flux, while small‐sized anions penetrate the inner Helmholtz layer to construct an inorganic‐rich solid electrolyte interphase. As a representative example, we develop (fluoromethyl)triphenylphosphonium tetrafluoroborate (FPB), featuring a 3D non‐planar cation (FP +) paired with a small‐sized anion (BF 4 −), which enables spatial division of labor at the anode interface. Consequently, the FPB‐regulated electrolyte enables the Li||Li symmetric cell to cycle for over 1500 h. The Li||NCM811 full cell delivers stable cycling over 400 cycles at 1C (RT) and maintains stable operation for 150 cycles under harsh conditions (cathode loading≈13 mg cm −2, 45 °C). This work not only validates the effectiveness of non‐planar ionic additives in modulating interfacial chemistry, but also establishes a feasible molecular design strategy for next‐generation high‐performance LMBs.",
-    "tags": [
-      "Li metal anode",
-      "Dendrite/interface",
-      "Electrolyte",
-      "Solid-state LMB",
-      "Characterization/modeling"
-    ],
-    "score": 6
-  },
-  {
-    "id": "https://openalex.org/W7252468849",
-    "title": "Covalently Crosslinked MOF‐Based Polymer Electrolytes via In Situ Polymerization for High‐Performance Lithium Metal Batteries",
-    "authors": "Yi Zhang, Zhenyu Huang, Huiya Cui, Jianlong Cong, Kunchi Xie, Peng Wei et al.",
-    "journal": "Advanced Energy Materials",
-    "journal_rank": 12,
-    "issn": "1614-6832",
-    "date": "2026-12-15",
-    "year": 2026,
-    "doi_url": "https://doi.org/10.1002/aenm.71948",
-    "cited_by_count": 0,
-    "open_access": false,
-    "abstract": "Integrating metal‐organic frameworks (MOFs) into polymer electrolytes holds promise for solid‐state lithium batteries, yet severe filler agglomeration and poor phase compatibility often influence performance. Herein, an interfacial engineering combining physical pre‐anchoring with in situ covalent crosslinking is proposed to construct a highly homogeneous MOF‐based composite polymer electrolyte. Concretely, MOFs are functionalized with vinyl groups to be molecular‐level crosslinkers that undergo covalent copolymerization with fluorinated monomers, establishing an elegantly engineered 3D interpenetrating network. This unique architecture establishes an efficient ion‐sieving environment through synergistic effects of homogeneous polymer‐MOF interfaces and modulated Li + solvation sheaths, yielding a high ion conductivity (0.75 mS cm −1) and elevated Li + transference number (0.68). These merits enable Li||Li symmetric cells to cycle for nearly 4000 h. SPAN||Li and LMFP||Li cells delivered 1000 and 800 cycles, respectively, while being compatible with LMFP systems under high loading (21.9 mg cm −2) and polymer content (50 wt%). Impressively, the assembled LMFP||Li (1.2 Ah) pouch cells exhibited long cycling stability of 150 cycles with the energy density of 354.9 Wh kg −1. Meanwhile, they delivered outstanding abuse tolerance against bending, cutting, and nail penetration. This work provides a novel strategy to improve the stability of functional MOF fillers in solid‐state lithium batteries.",
-    "tags": [
-      "Dendrite/interface",
-      "Electrolyte",
-      "Characterization/modeling"
     ],
     "score": 3
   },
